@@ -1,6 +1,54 @@
 {
- "generated": "2026-11-30T06:00:55+02:00",
+ "generated": "2026-12-01T06:01:14+02:00",
  "issues": [
+  {
+   "title": "Daily Digest [Dec 01]",
+   "delivered": "2026-12-01",
+   "articles": [
+    {
+     "title": "The Dream of Gold (Brenda Wineapple)",
+     "source": "New York Review of Books",
+     "url": "https://www.nybooks.com/articles/2026/12/17/the-dream-of-gold-the-rush-philbrick/",
+     "read": false
+    },
+    {
+     "title": "The Word Made Flesh (Anna Della Subin)",
+     "source": "New York Review of Books",
+     "url": "https://www.nybooks.com/articles/2026/12/17/the-word-made-flesh-presence-maglaque/",
+     "read": false
+    },
+    {
+     "title": "Painting to Transform the World (Colin B. Bailey)",
+     "source": "New York Review of Books",
+     "url": "https://www.nybooks.com/articles/2026/12/17/painting-to-transform-the-world-jacques-louis-david/",
+     "read": false
+    },
+    {
+     "title": "On “Chasin’ Fur,” the Barbaric Yet Completely Legal Way to Hunt Wolves in Wyoming",
+     "source": "Literary Hub",
+     "url": "https://lithub.com/on-chasin-fur-the-barbaric-yet-completely-legal-way-to-hunt-wolves-in-wyoming/",
+     "read": false
+    },
+    {
+     "title": "A passionate life",
+     "source": "Times Literary Supplement",
+     "url": "https://www.the-tls.com/literature-by-region/european-literature/the-complete-correspondence-of-friedrich-holderlin-friedrich-holderlin-david-e-wellbery",
+     "read": false
+    },
+    {
+     "title": "The plot against the novel",
+     "source": "Times Literary Supplement",
+     "url": "https://www.the-tls.com/literature-by-region/british-literature/a-history-of-the-novel-in-britain-philip-hensher-book-review-daniel-karlin",
+     "read": false
+    },
+    {
+     "title": "Striving blind and raw",
+     "source": "Aeon",
+     "url": "https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation",
+     "read": false
+    }
+   ]
+  },
   {
    "title": "The New Yorker Magazine [Nov 30]",
    "delivered": "2026-11-30",
