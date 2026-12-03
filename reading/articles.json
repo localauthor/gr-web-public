@@ -1,6 +1,54 @@
 {
- "generated": "2026-12-01T06:01:14+02:00",
+ "generated": "2026-12-03T06:01:28+02:00",
  "issues": [
+  {
+   "title": "Daily Digest [Dec 03]",
+   "delivered": "2026-12-03",
+   "articles": [
+    {
+     "title": "Ghaith Abdul-Ahad: The Fall of Mocha",
+     "source": "London Review of Books",
+     "url": "https://www.lrb.co.uk/the-paper/v48/n22/ghaith-abdul-ahad/the-fall-of-mocha",
+     "read": false
+    },
+    {
+     "title": "Andrew O’Hagan: Take Note: A Nimble History of Shorthand by Andrew Hill",
+     "source": "London Review of Books",
+     "url": "https://www.lrb.co.uk/the-paper/v48/n22/andrew-o-hagan/loops-and-dashes",
+     "read": false
+    },
+    {
+     "title": "A Hebridean Homecoming (Colm Tóibín)",
+     "source": "New York Review of Books",
+     "url": "https://www.nybooks.com/articles/2026/12/17/a-hebridean-homecoming-john-of-john/",
+     "read": false
+    },
+    {
+     "title": "The Art of Aging (E. Tammy Kim)",
+     "source": "New York Review of Books",
+     "url": "https://www.nybooks.com/articles/2026/12/17/the-art-of-aging-art-festivals-japan/",
+     "read": false
+    },
+    {
+     "title": "The Horror Stories of Mark Twain",
+     "source": "Literary Hub",
+     "url": "https://lithub.com/the-horror-stories-of-mark-twain/",
+     "read": false
+    },
+    {
+     "title": "Embracing contradiction",
+     "source": "Times Literary Supplement",
+     "url": "https://www.the-tls.com/lives/biography/john-mcgahern-frank-shovlin-book-review-eimear-mcbride",
+     "read": false
+    },
+    {
+     "title": "Jane Austen’s creative writing tips for niece go up for auction",
+     "source": "Guardian Books",
+     "url": "https://www.theguardian.com/books/2026/dec/02/jane-austens-creative-writing-tips-for-niece-go-up-for-auction",
+     "read": false
+    }
+   ]
+  },
   {
    "title": "Daily Digest [Dec 01]",
    "delivered": "2026-12-01",
@@ -9,7 +57,7 @@
      "title": "The Dream of Gold (Brenda Wineapple)",
      "source": "New York Review of Books",
      "url": "https://www.nybooks.com/articles/2026/12/17/the-dream-of-gold-the-rush-philbrick/",
-     "read": false
+     "read": true
     },
     {
      "title": "The Word Made Flesh (Anna Della Subin)",
