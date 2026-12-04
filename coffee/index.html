@@ -114,8 +114,36 @@
   }
   .scale .dose { min-width: 3ch; text-align: center; font-weight: 700; font-size: 1.1rem; }
   .scale .hint { color: var(--muted); font-size: .8rem; flex-basis: 100%; }
-  .timer { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 12px 0 6px; }
-  .clock { font-variant-numeric: tabular-nums; font-size: 3rem; font-weight: 700; line-height: 1; min-width: 3.4ch; }
+  .sect { font-size: .78rem; color: var(--muted); margin: 18px 0 4px; text-transform: uppercase; letter-spacing: .5px; }
+  .curbox { border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; margin-top: 14px; background: var(--card); }
+  .currow { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .curlbl { font-size: .78rem; color: var(--muted); margin: 0; text-transform: uppercase; letter-spacing: .5px; }
+  .elapsedlbl { font-size: .8rem; color: var(--muted); margin: 0; font-variant-numeric: tabular-nums; }
+  .curtxt { font-size: 1.35rem; font-weight: 700; margin: 2px 0 10px; }
+  .bar2 { height: 6px; border-radius: 3px; background: var(--accent-soft); overflow: hidden; }
+  .barfill { height: 100%; width: 0; background: var(--muted); transition: width .25s linear; }
+  .nextbox {
+    display: flex; justify-content: space-between; align-items: center; gap: 12px;
+    background: var(--accent-soft); border-radius: 14px; padding: 16px; margin: 12px 0;
+  }
+  .nextlbl { font-size: .78rem; color: var(--accent); margin: 0; text-transform: uppercase; letter-spacing: .5px; }
+  .nexttxt { font-size: 1.35rem; font-weight: 700; margin: 2px 0 0; color: var(--accent); }
+  .countcol { text-align: right; flex: 0 0 auto; }
+  .count { font-variant-numeric: tabular-nums; font-size: 3.2rem; font-weight: 700; line-height: 1; margin: 0; color: var(--accent); }
+  .sub { font-size: .75rem; color: var(--muted); margin: 4px 0 0; min-height: 1em; }
+  .nextbox.over .count { color: #b45309; }
+  @media (prefers-color-scheme: dark) { .nextbox.over .count { color: #f0b060; } }
+  .result { background: var(--accent-soft); border-radius: 14px; padding: 16px; margin: 12px 0; }
+  .reslbl { font-size: .78rem; color: var(--accent); margin: 0; text-transform: uppercase; letter-spacing: .5px; }
+  .restime { font-variant-numeric: tabular-nums; font-size: 3rem; font-weight: 700; line-height: 1.1; margin: 2px 0 0; color: var(--accent); }
+  .restarget { font-size: .9rem; color: var(--muted); margin: 0 0 8px; }
+  .reshint { font-size: 1rem; margin: 0 0 10px; }
+  .logline { font-size: .85rem; color: var(--muted); margin: 0 0 8px; word-break: break-word; }
+  .copy {
+    border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px;
+    padding: 6px 14px; font: inherit; font-size: .85rem; cursor: pointer;
+  }
+  .btns { display: flex; gap: 10px; }
   .go {
     border: 0; border-radius: 999px; padding: 12px 26px; font: inherit; font-size: 1.05rem; font-weight: 700; cursor: pointer;
     background: var(--accent); color: var(--card);
@@ -124,14 +152,14 @@
     border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px;
     padding: 12px 18px; font: inherit; cursor: pointer;
   }
-  .next { flex-basis: 100%; font-size: .9rem; color: var(--muted); min-height: 1.4em; }
   ul.steps { list-style: none; margin: 8px 0 0; padding: 0; }
   ul.steps li { margin: 3px 0; border-radius: 10px; transition: background .2s; }
   ul.steps li.active { background: var(--active); }
   ul.steps label { display: flex; gap: 12px; align-items: flex-start; padding: 10px 10px; cursor: pointer; font-size: 1.05rem; }
   ul.steps input { margin-top: 4px; width: 22px; height: 22px; flex: 0 0 auto; accent-color: var(--accent); }
   ul.steps li.done .txt { text-decoration: line-through; opacity: .55; }
-  #brew.flash .clock { color: var(--accent); }
+  #brew.flash .nextbox { box-shadow: 0 0 0 3px var(--accent); }
+.scale button:disabled { opacity: .35; pointer-events: none; }
 </style>
 </head>
 <body>
@@ -402,6 +430,15 @@
   function amt(text, f) {
     return text.replace(/\[\[(\d+(?:\.\d+)?)\]\]/g, function (_, n) { return String(Math.round(parseFloat(n) * f)); });
   }
+  function targetWindow(r) {
+    var m = /(\d+):(\d\d)\s*-\s*(\d+):(\d\d)/.exec(r.time || '');
+    if (m) return { lo: +m[1] * 60 + +m[2], hi: +m[3] * 60 + +m[4] };
+    m = /<\s*(\d+):(\d\d)/.exec(r.time || '');
+    if (m) return { lo: 0, hi: +m[1] * 60 + +m[2] };
+    m = /~\s*(\d+):(\d\d)/.exec(r.time || '');
+    if (m) { var c = +m[1] * 60 + +m[2]; return { lo: c - 30, hi: c + 30 }; }
+    return { lo: r.end - 30, hi: r.end + 30 };
+  }
   function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
   function statsHtml(r, f) {
     return '<div class="stat"><b>' + Math.round(r.water * f) + ' g</b><span class="lbl">water</span></div>' +
@@ -502,16 +539,26 @@
         '<button type="button" class="rs">reset</button>' +
         '<span class="hint">Grind and timing may need a small tweak.</span></div>' +
       '<div class="stats"></div>' +
-      '<div class="timer"><span class="clock">0:00</span>' +
-        '<button type="button" class="go">Start</button>' +
-        '<button type="button" class="rst">Reset</button>' +
-        '<span class="next"></span></div>' +
-      '<ul class="steps"></ul>' +
+      '<div class="curbox"><div class="currow"><p class="curlbl">Current</p>' +
+        '<p class="elapsedlbl">Elapsed <span class="elapsed">0:00</span></p></div>' +
+        '<p class="curtxt"></p><div class="bar2"><div class="barfill"></div></div></div>' +
+      '<div class="nextbox"><div class="nextcol"><p class="nextlbl">Next</p><p class="nexttxt"></p></div>' +
+        '<div class="countcol"><p class="count">Ready</p><p class="sub"></p></div></div>' +
+      '<div class="result" hidden><p class="reslbl">Total brew time</p><p class="restime"></p>' +
+        '<p class="restarget"></p><p class="reshint"></p><p class="logline"></p>' +
+        '<button type="button" class="copy">Copy for log</button></div>' +
+      '<div class="btns"><button type="button" class="go">Start</button>' +
+        '<button type="button" class="rst">Reset</button></div>' +
+      '<p class="sect">All steps</p><ul class="steps"></ul>' +
       '<p class="tip"></p>';
     brewBody.querySelector('h2').textContent = r.title + (bags.length > 1 ? ' · ' + bag.name : '');
     var doseEl = brewBody.querySelector('.dose'), statsEl = brewBody.querySelector('.stats');
     var stepsEl = brewBody.querySelector('.steps'), tipEl = brewBody.querySelector('.tip');
-    var clock = brewBody.querySelector('.clock'), goBtn = brewBody.querySelector('.go'), nextEl = brewBody.querySelector('.next');
+    var q = function (sel) { return brewBody.querySelector(sel); };
+    var goBtn = q('.go'), copyBtn = q('.copy'), resultEl = q('.result'), nextBox = q('.nextbox');
+    var curTxt = q('.curtxt'), barFill = q('.barfill'), elapsedEl = q('.elapsed');
+    var countEl = q('.count'), subEl = q('.sub'), nextLblEl = q('.nextlbl'), nextTxtEl = q('.nexttxt');
+    var resTime = q('.restime'), resTarget = q('.restarget'), resHint = q('.reshint'), logLine = q('.logline');
 
     var stepEls = r.steps.map(function () {
       var li = document.createElement('li');
@@ -537,67 +584,157 @@
       var changed = dose !== r.coffee;
       brewBody.querySelector('.rs').hidden = !changed;
       brewBody.querySelector('.hint').hidden = !changed;
+      refresh();
     }
-    function setDose(d) { d = Math.max(5, Math.min(80, d)); factor = d / r.coffee; render(); }
+    function setDose(d) { if (started) return; d = Math.max(5, Math.min(80, d)); factor = d / r.coffee; render(); }
     brewBody.querySelector('.dec').addEventListener('click', function () { setDose(Math.round(r.coffee * factor) - 1); });
     brewBody.querySelector('.inc').addEventListener('click', function () { setDose(Math.round(r.coffee * factor) + 1); });
     brewBody.querySelector('.rs').addEventListener('click', function () { setDose(r.coffee); });
+    var scaleBtns = brewBody.querySelectorAll('.scale button');
 
     // Timer
-    var startedAt = 0, elapsedBase = 0, tick = null, fired = {}, finished = false;
+    var startedAt = 0, elapsedBase = 0, tick = null, fired = {}, finished = false, started = false, finalTime = 0;
     function elapsed() { return elapsedBase + (tick ? (Date.now() - startedAt) / 1000 : 0); }
     function flash() { brewEl.classList.add('flash'); setTimeout(function () { brewEl.classList.remove('flash'); }, 600); }
-    // Pour-over timers run past the target until paused, to time the draw-down. AeroPress timers stop themselves.
+    // Pour-over timers keep running after the last pour to time the draw-down, and "Drained" stops them.
+    // AeroPress timers stop themselves.
     var pourOver = r.brewer !== 'aeropress';
-    function update() {
+    var win = targetWindow(r);
+    var timedIdx = [];
+    r.steps.forEach(function (s, i) { if (s.at != null) timedIdx.push(i); });
+    function stepText(i) { return amt(r.steps[i].t, factor); }
+    function phase() {
       var t = elapsed(), activeIdx = -1, nextIdx = -1;
-      var past = pourOver && t >= r.end;
-      clock.textContent = fmtTime(t);
-      r.steps.forEach(function (s, i) {
-        if (s.at == null) return;
-        if (s.at <= t) activeIdx = i; else if (nextIdx < 0) nextIdx = i;
+      if (!started) nextIdx = timedIdx.length ? timedIdx[0] : -1;
+      else timedIdx.forEach(function (i) {
+        var a = r.steps[i].at;
+        if (a <= t) activeIdx = i; else if (nextIdx < 0) nextIdx = i;
       });
-      r.steps.forEach(function (s, i) {
+      var drawdown = pourOver && started && !finished && activeIdx >= 0 && nextIdx < 0;
+      return { t: t, activeIdx: activeIdx, nextIdx: nextIdx, drawdown: drawdown };
+    }
+    function refresh() {
+      var p = phase(), t = finished ? finalTime : p.t, activeIdx = p.activeIdx, nextIdx = p.nextIdx;
+      var showResult = finished && pourOver;
+      resultEl.hidden = !showResult;
+      nextBox.hidden = showResult;
+      nextBox.classList.remove('over');
+      elapsedEl.textContent = fmtTime(t);
+
+      // Current card
+      var frac = 0;
+      if (!started) curTxt.textContent = 'Not started';
+      else if (finished) { curTxt.textContent = 'Finished'; frac = 1; }
+      else {
+        curTxt.textContent = activeIdx >= 0 ? stepText(activeIdx) : 'Get ready';
+        if (activeIdx >= 0) {
+          var from = r.steps[activeIdx].at, to = nextIdx >= 0 ? r.steps[nextIdx].at : r.end;
+          frac = (t - from) / (to - from);
+        }
+      }
+      barFill.style.width = Math.max(0, Math.min(1, frac)) * 100 + '%';
+
+      // Next card
+      if (finished && !pourOver) {
+        countEl.textContent = 'Done'; subEl.textContent = '';
+        nextLblEl.textContent = 'Finished'; nextTxtEl.textContent = 'Enjoy your coffee.';
+      } else if (!started) {
+        countEl.textContent = 'Ready'; subEl.textContent = 'tap start';
+        nextLblEl.textContent = 'First step';
+        nextTxtEl.textContent = nextIdx >= 0 ? stepText(nextIdx) : '';
+      } else if (p.drawdown) {
+        var left = r.end - t;
+        nextLblEl.textContent = 'Draw-down';
+        nextTxtEl.textContent = 'Tap Drained when it stops dripping.';
+        if (left > 0) { countEl.textContent = fmtTime(Math.ceil(left)); subEl.textContent = 'to target ' + fmtTime(r.end); }
+        else { countEl.textContent = '+' + fmtTime(Math.floor(-left)); subEl.textContent = 'over target'; nextBox.classList.add('over'); }
+      } else if (nextIdx >= 0) {
+        countEl.textContent = fmtTime(Math.ceil(r.steps[nextIdx].at - t)); subEl.textContent = 'to next step';
+        nextLblEl.textContent = 'Next'; nextTxtEl.textContent = stepText(nextIdx);
+      } else {
+        countEl.textContent = fmtTime(Math.ceil(r.end - t)); subEl.textContent = 'to finish';
+        nextLblEl.textContent = 'Finish'; nextTxtEl.textContent = 'Done at about ' + fmtTime(r.end);
+      }
+
+      // Result card (pour-over, after Drained)
+      if (showResult) {
+        resTime.textContent = fmtTime(finalTime);
+        resTarget.textContent = 'Target ' + r.time;
+        resHint.textContent = finalTime > win.hi ? 'Slow. If it tasted bitter or muddy, try 1-2 clicks coarser.'
+          : finalTime < win.lo ? 'Fast. If it tasted thin or sour, try 1-2 clicks finer.'
+          : 'In range. If you liked the cup, keep these settings.';
+        var parts = [r.title];
+        if (bags.length > 1) parts.push(bag.name);
+        parts.push(Math.round(r.coffee * factor) + ' g', Math.round(r.water * factor) + ' g', r.temp, r.clicks + ' clicks', fmtTime(finalTime));
+        logLine.textContent = parts.join(' · ');
+      }
+
+      // Steps
+      stepEls.forEach(function (li, i) {
+        var s = r.steps[i];
         if (s.at == null) return;
-        var li = stepEls[i];
-        li.classList.toggle('active', i === activeIdx && !finished && !past);
-        if (i < activeIdx || finished || past) { li.classList.add('done'); li.querySelector('input').checked = true; }
-        if (s.at <= t && !fired[i]) { fired[i] = true; if (s.at > 0) { beep(false); flash(); } }
+        li.classList.toggle('active', started && !finished && i === activeIdx && !(pourOver && t >= r.end));
+        if (finished || (started && (i < activeIdx || (pourOver && t >= r.end)))) {
+          li.classList.add('done'); li.querySelector('input').checked = true;
+        }
       });
-      if (finished) nextEl.textContent = 'Done. Enjoy.';
-      else if (past) nextEl.textContent = 'Press Pause when the draw-down ends.';
-      else if (nextIdx >= 0) {
-        var label = amt(r.steps[nextIdx].t, factor);
-        nextEl.textContent = 'Next in ' + fmtTime(r.steps[nextIdx].at - t) + ': ' + label;
-      } else if (activeIdx >= 0) nextEl.textContent = 'Finish at about ' + fmtTime(r.end) + (pourOver ? '. Press Pause when the draw-down ends.' : '');
-      else nextEl.textContent = '';
-      if (past) { if (tick && !fired.end) { fired.end = true; beep(true); flash(); } }
-      else if (!pourOver && t >= r.end && tick) { finished = true; pause(true); update(); beep(true); flash(); }
+
+      // The amounts are fixed once the timer has started; Reset unlocks them.
+      scaleBtns.forEach(function (bt) { bt.disabled = started; });
+
+      // Button
+      if (!tick) goBtn.textContent = finished ? 'Start' : (started ? 'Resume' : 'Start');
+      else goBtn.textContent = p.drawdown ? 'Drained' : 'Pause';
+      return t;
+    }
+    function update() {
+      var t = refresh();
+      timedIdx.forEach(function (i) {
+        var a = r.steps[i].at;
+        if (a <= t && !fired[i]) { fired[i] = true; if (a > 0) { beep(false); flash(); } }
+      });
+      if (pourOver) {
+        if (t >= r.end && tick && !fired.end) { fired.end = true; beep(true); flash(); }
+      } else if (t >= r.end && tick) {
+        finalTime = t; finished = true; pause(); refresh(); beep(true); flash();
+      }
     }
     function start() {
       if (tick) return;
       ensureAudio();
       if (finished) resetTimer();
+      started = true;
       startedAt = Date.now();
       tick = setInterval(update, 250);
-      goBtn.textContent = 'Pause';
       update();
     }
-    function pause(done) {
+    function pause() {
       if (!tick) return;
       elapsedBase += (Date.now() - startedAt) / 1000;
       clearInterval(tick); tick = null;
-      goBtn.textContent = done ? 'Start' : 'Resume';
+    }
+    function drained() {
+      finalTime = elapsed(); finished = true;
+      pause(); refresh(); beep(true);
     }
     function resetTimer() {
-      if (tick) pause(false);
-      elapsedBase = 0; fired = {}; finished = false;
-      goBtn.textContent = 'Start';
+      if (tick) pause();
+      elapsedBase = 0; fired = {}; finished = false; started = false; finalTime = 0;
       stepEls.forEach(function (li) { li.classList.remove('active', 'done'); li.querySelector('input').checked = false; });
-      clock.textContent = '0:00'; nextEl.textContent = '';
+      copyBtn.textContent = 'Copy for log';
+      refresh();
     }
-    goBtn.addEventListener('click', function () { if (tick) pause(false); else start(); });
+    goBtn.addEventListener('click', function () {
+      if (finished) start();
+      else if (tick) { if (phase().drawdown) drained(); else { pause(); refresh(); } }
+      else start();
+    });
     brewBody.querySelector('.rst').addEventListener('click', resetTimer);
+    copyBtn.addEventListener('click', function () {
+      try {
+        navigator.clipboard.writeText(logLine.textContent).then(function () { copyBtn.textContent = 'Copied'; }, function () { copyBtn.textContent = 'Copy failed'; });
+      } catch (e) { copyBtn.textContent = 'Copy failed'; }
+    });
 
     teardown = function () { if (tick) { clearInterval(tick); tick = null; } };
     render();
