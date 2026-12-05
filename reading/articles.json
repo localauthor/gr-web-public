@@ -1,6 +1,54 @@
 {
- "generated": "2026-12-03T06:01:28+02:00",
+ "generated": "2026-12-05T06:01:56+02:00",
  "issues": [
+  {
+   "title": "Daily Digest [Dec 05]",
+   "delivered": "2026-12-05",
+   "articles": [
+    {
+     "title": "T.J. Clark: The Watteau Effect",
+     "source": "London Review of Books",
+     "url": "https://www.lrb.co.uk/the-paper/v48/n22/t.j.-clark/the-watteau-effect",
+     "read": false
+    },
+    {
+     "title": "Dennis Duncan: Six Toes on Her Right Foot",
+     "source": "London Review of Books",
+     "url": "https://www.lrb.co.uk/the-paper/v48/n22/dennis-duncan/six-toes-on-her-right-foot",
+     "read": false
+    },
+    {
+     "title": "Tom Johnson: Magdalena Coline: A Life beyond Slavery in Mediterranean Europe by Daniel Lord Smail",
+     "source": "London Review of Books",
+     "url": "https://www.lrb.co.uk/the-paper/v48/n22/tom-johnson/a-houppelande-and-a-cloak",
+     "read": false
+    },
+    {
+     "title": "No Surrender",
+     "source": "n+1",
+     "url": "https://www.nplusonemag.com/online-only/online-only/no-surrender-2/",
+     "read": false
+    },
+    {
+     "title": "On American Amnesia in the Wake of America 250",
+     "source": "Literary Hub",
+     "url": "https://lithub.com/on-american-amnesia-in-the-wake-of-america-250/",
+     "read": false
+    },
+    {
+     "title": "Justine Kurland’s Self-Reckoning with Photography",
+     "source": "Aperture",
+     "url": "https://aperture.org/editorial/justine-kurlands-self-reckoning-with-photography/",
+     "read": false
+    },
+    {
+     "title": "On Dissenters and Martyrs",
+     "source": "3 Quarks Daily",
+     "url": "https://hedgehogreview.com/web-features/thr/posts/on-dissenters-and-martyrs",
+     "read": false
+    }
+   ]
+  },
   {
    "title": "Daily Digest [Dec 03]",
    "delivered": "2026-12-03",
@@ -75,7 +123,7 @@
      "title": "On “Chasin’ Fur,” the Barbaric Yet Completely Legal Way to Hunt Wolves in Wyoming",
      "source": "Literary Hub",
      "url": "https://lithub.com/on-chasin-fur-the-barbaric-yet-completely-legal-way-to-hunt-wolves-in-wyoming/",
-     "read": false
+     "read": true
     },
     {
      "title": "A passionate life",
