@@ -1,6 +1,150 @@
 {
- "generated": "2026-12-06T06:01:13+02:00",
+ "generated": "2026-12-07T06:01:01+02:00",
  "issues": [
+  {
+   "title": "The New Yorker Magazine [Dec 07]",
+   "delivered": "2026-12-07",
+   "articles": [
+    {
+     "title": "Dinner and “The Dead”",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/culture/goings-on/dinner-and-the-dead",
+     "read": false
+    },
+    {
+     "title": "Celebrating the Holidays in N.Y.C.",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/culture/goings-on/celebrating-the-holidays-in-nyc",
+     "read": false
+    },
+    {
+     "title": "Should the Democrats Impeach Pete Hegseth?",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/11/30/the-uses-of-impeachment",
+     "read": false
+    },
+    {
+     "title": "Amid Heckles and Hurrahs, Anthropic Rings In a New Era",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/11/30/amid-heckles-and-hurrahs-anthropic-rings-in-a-new-era",
+     "read": false
+    },
+    {
+     "title": "One Man’s Quest to End Daylight Savings",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/11/30/one-mans-quest-to-end-daylight-savings",
+     "read": false
+    },
+    {
+     "title": "Mary Gauthier Wants to Help You Heal",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/11/30/mary-gauthier-wants-to-help-you-heal",
+     "read": false
+    },
+    {
+     "title": "Matt Salinger Doesn’t Know Where the Ducks Go",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/11/30/matt-salinger-doesnt-know-where-the-ducks-go",
+     "read": false
+    },
+    {
+     "title": "After a Record Loss, Leopold Aschenbrenner Is Still Betting Everything on A.I.",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/11/30/after-a-record-loss-leopold-aschenbrenner-is-still-betting-everything-on-ai",
+     "read": false
+    },
+    {
+     "title": "The Great Wealth Transfer Is Causing Trust Issues",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/11/30/the-great-wealth-transfer-is-causing-trust-issues",
+     "read": false
+    },
+    {
+     "title": "Is Norway’s Oil Fund a Blessing or a Curse?",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/11/30/is-norways-oil-fund-a-blessing-or-a-curse",
+     "read": false
+    },
+    {
+     "title": "Scott Bessent’s Economic Turnaround",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/11/30/scott-bessent-profile",
+     "read": false
+    },
+    {
+     "title": "The Kings of Cocaine Are Masters of Stealth",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/11/30/the-kings-of-cocaine-are-masters-of-stealth",
+     "read": false
+    },
+    {
+     "title": "Our Agenda Is Not Scary at All",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/11/30/our-agenda-is-not-scary-at-all",
+     "read": false
+    },
+    {
+     "title": "“Out of Time”",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/11/30/out-of-time-fiction-mary-gaitskill",
+     "read": false
+    },
+    {
+     "title": "What Happens After We Flush?",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/11/30/after-the-flush-nick-kawa-book-review",
+     "read": false
+    },
+    {
+     "title": "Briefly Noted",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/11/30/all-the-presidents-wars-the-revolutionary-origins-of-language-enough-about-love-winter-song",
+     "read": false
+    },
+    {
+     "title": "How Realistic Are Foreign-Policy Realists?",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/11/30/the-realist-david-m-sacks-book-review",
+     "read": false
+    },
+    {
+     "title": "Bruce Norris’s Ferociously Challenging “Downstate”",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/11/30/downstate-theatre-review",
+     "read": false
+    },
+    {
+     "title": "The Middling State of the Sitcom",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/11/30/dig-tv-review-the-fall-and-rise-of-reggie-dinkins",
+     "read": false
+    },
+    {
+     "title": "“All of a Sudden” Exalts the Power of Talk",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/11/30/all-of-a-sudden-movie-review",
+     "read": false
+    },
+    {
+     "title": "“No Prophet”",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/11/30/no-prophet-nasser-rabah-poem",
+     "read": false
+    },
+    {
+     "title": "“Chickenpox”",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/11/30/chickenpox-jane-shore-poem",
+     "read": false
+    },
+    {
+     "title": "The Crossword: Wednesday, November 18, 2026",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/puzzles-and-games-dept/crossword/2026/11/18",
+     "read": false
+    }
+   ]
+  },
   {
    "title": "Daily Digest [Dec 05]",
    "delivered": "2026-12-05",
