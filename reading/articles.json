@@ -1,6 +1,48 @@
 {
- "generated": "2026-12-07T06:01:01+02:00",
+ "generated": "2026-12-08T06:01:19+02:00",
  "issues": [
+  {
+   "title": "Daily Digest [Dec 08]",
+   "delivered": "2026-12-08",
+   "articles": [
+    {
+     "title": "No critic did more for John Ashbery's reputation than Harold Bloom. No critic read him more narrowly",
+     "source": "Arts & Letters Daily",
+     "url": "https://evankindley.substack.com/p/how-harold-bloom-got-john-ashbery",
+     "read": false
+    },
+    {
+     "title": "Rorty’s Bubble",
+     "source": "3 Quarks Daily",
+     "url": "https://drb.ie/article/rereading-4-rortys-bubble/",
+     "read": false
+    },
+    {
+     "title": "On Biographers and the Diaries They Read",
+     "source": "Literary Hub",
+     "url": "https://lithub.com/on-biographers-and-the-diaries-they-read/",
+     "read": false
+    },
+    {
+     "title": "Permission to belong",
+     "source": "Aeon",
+     "url": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
+     "read": false
+    },
+    {
+     "title": "From the frying pan into the mire",
+     "source": "Times Literary Supplement",
+     "url": "https://www.the-tls.com/literature-by-region/european-literature/ihr-loscht-das-feuer-mit-benzin-wolf-biermann-book-review-karen-leeder",
+     "read": false
+    },
+    {
+     "title": "Julien Offray de La Mettrie’s Man a Machine (1749 edition)",
+     "source": "The Public Domain Review",
+     "url": "https://publicdomainreview.org/collection/man-a-machine",
+     "read": false
+    }
+   ]
+  },
   {
    "title": "The New Yorker Magazine [Dec 07]",
    "delivered": "2026-12-07",
