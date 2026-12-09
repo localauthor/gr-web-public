@@ -61,16 +61,10 @@
     background: transparent; color: var(--muted); cursor: pointer;
   }
   .subtabs button[aria-selected="true"] { background: var(--card); color: var(--accent); box-shadow: 0 1px 2px rgba(0,0,0,.15); }
-  #try .subtabs button { padding-left: 12px; padding-right: 12px; }
+  #recipes .subtabs button { padding-left: 12px; padding-right: 12px; }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px; margin-bottom: 14px; }
   .card h3 { margin: 0; font-size: 1.1rem; }
   .row { display: flex; justify-content: flex-start; align-items: center; flex-wrap: wrap; gap: 4px 10px; }
-  .badge {
-    flex: 0 0 auto; font-size: .8rem; font-weight: 700; border-radius: 999px; padding: 3px 10px;
-    background: var(--good-soft); color: var(--good);
-  }
-  .badge.neutral { background: var(--accent-soft); color: var(--accent); }
-  .badge.try { background: var(--warn-soft); color: var(--accent); }
   .note { color: var(--muted); font-size: .92rem; margin: 4px 0 8px; }
   .stats {
     display: grid; grid-template-columns: max-content max-content; gap: 3px 22px;
@@ -175,35 +169,23 @@
 
 <header>
   <h1>Coffee Recipe Book</h1>
-  <p>AeroPress · Hario V60 · Able Kone · Melitta #4 · Baratza Encore · updated 27 Nov 2026</p>
+  <p>AeroPress · Hario V60 · Able Kone · Melitta #4 · Baratza Encore · updated 9 Dec 2026</p>
   <p id="beans">Roast: medium</p>
 </header>
 
 <nav role="tablist" aria-label="Sections">
-  <button role="tab" aria-selected="true" data-tab="best">Best</button>
-  <button role="tab" aria-selected="false" data-tab="try">To try</button>
+  <button role="tab" aria-selected="true" data-tab="recipes">Recipes</button>
   <button role="tab" aria-selected="false" data-tab="dial">Dial in</button>
   <button role="tab" aria-selected="false" data-tab="gear">Gear</button>
 </nav>
 
 <main>
 
-<section id="best">
-  <p class="lead">The AeroPress recipes rate 5 and 4.5; the best V60 so far rates 4.</p>
+<section id="recipes">
+  <p class="lead">Sizes are grams of water.</p>
   <div class="subtabs" role="tablist" aria-label="Brewer">
     <button role="tab" aria-selected="true" data-brewer="aeropress">AeroPress</button>
     <button role="tab" aria-selected="false" data-brewer="v60">V60</button>
-    <button role="tab" aria-selected="false" data-brewer="kone">Kone</button>
-    <button role="tab" aria-selected="false" data-brewer="flat">Melitta #4</button>
-  </div>
-  <div class="cards"></div>
-</section>
-
-<section id="try" hidden>
-  <p class="lead">Untested recipes to dial in. Sizes are grams of water.</p>
-  <div class="subtabs" role="tablist" aria-label="Brewer">
-    <button role="tab" aria-selected="false" data-brewer="aeropress">AeroPress</button>
-    <button role="tab" aria-selected="true" data-brewer="v60">V60</button>
     <button role="tab" aria-selected="false" data-brewer="kone">Kone</button>
     <button role="tab" aria-selected="false" data-brewer="flat">Melitta #4</button>
   </div>
@@ -249,7 +231,7 @@
       <li><strong>Baratza Encore:</strong> V60 has worked at 14-19 clicks, AeroPress espresso-style at 14, AeroPress inverted at 26.</li>
       <li><strong>Hario Skerton Pro:</strong> 3 clicks from the bottom stalled the V60 (over 4:00, muddy). Try 5-6 clicks from the bottom. Settings do not match the Encore's.</li>
       <li><strong>V60 size 02:</strong> Comfortable up to about 35 g of coffee and 450 g of water; these are approximate. For more, brew in two batches or use a 03.</li>
-      <li><strong>Able Kone:</strong> Reusable metal filter. Not dialed in yet; grind settings under To try are estimates.</li>
+      <li><strong>Able Kone:</strong> Reusable metal filter. Not dialed in yet; grind settings are estimates.</li>
       <li><strong>Melitta #4:</strong> Unbranded cone dripper with a narrow base. Not dialed in yet; check how much coffee it holds before a large batch.</li>
     </ul>
   </article>
@@ -274,8 +256,7 @@
   // [[n]] in text = an amount in grams that scales with the dose.
   // at = seconds on the timer when the step starts (steps without "at" are not timed).
   var recipes = [
-    { log: true, sec: 'best', brewer: 'aeropress', title: 'AeroPress, inverted', badge: '5 / 5', badgeClass: '',
-      note: 'Strong, sweet, no acidity. Drunk undiluted.',
+    { log: true, brewer: 'aeropress', title: 'AeroPress, inverted', note: 'Strong, sweet, no acidity. Drunk undiluted.',
       coffee: 30, water: 150, temp: '92°C', clicks: '26', time: '1:00', timeLabel: 'steep', end: 90,
       steps: [
         { t: 'Rinse the filter.' },
@@ -284,8 +265,7 @@
       ],
       tip: 'Makes about [[90]] g of concentrate (about 1:5).' },
 
-    { log: true, sec: 'best', brewer: 'aeropress', title: 'AeroPress, inverted, espresso-style', badge: '4.5 / 5', badgeClass: '',
-      note: 'Really nice. Concentrated, uses less coffee.',
+    { log: true, brewer: 'aeropress', title: 'AeroPress, inverted, espresso-style', note: 'Really nice. Concentrated, uses less coffee.',
       coffee: 18, water: 60, temp: '95°C', clicks: '14', time: '2:00', timeLabel: 'steep', end: 150,
       steps: [
         { t: 'Rinse the filter.' },
@@ -294,8 +274,7 @@
       ],
       tip: 'Makes about [[24]] g of concentrate (about 1:3).' },
 
-    { log: true, sec: 'best', brewer: 'v60', title: 'V60, 3 pours', badge: '4 / 5', badgeClass: '',
-      note: 'Best V60 so far: heavier and sweeter, with more body. Nov 20.',
+    { log: true, brewer: 'v60', title: 'V60, 3 pours', note: 'Heavier and sweeter, with more body.',
       coffee: 24, water: 300, temp: '95°C', clicks: '14', time: '<3:30', timeLabel: 'draw-down', end: 210,
       steps: [
         { t: 'Bloom with [[72]] g.', at: 0 },
@@ -303,8 +282,7 @@
         { t: 'Pour to [[300]] g.', at: 75 }
       ] },
 
-    { log: true, sec: 'try', brewer: 'v60', title: 'V60 4:6', badge: 'to try', badgeClass: 'try',
-      note: 'Makes about [[220]] g in the cup. At 19 clicks it rated 3.5/5: not bitter, a bit more flavor, 4:20 draw-down. Try 21 clicks, which should shorten the draw-down and bring out more flavor.',
+    { log: true, brewer: 'v60', title: 'V60 4:6', note: 'Makes about [[220]] g in the cup. At 19 clicks: not bitter, a bit more flavor, 4:20 draw-down. Try 21 clicks, which should shorten the draw-down and bring out more flavor.',
       coffee: 22, water: 264, temp: '95°C', clicks: '21', time: '3:15-3:45', timeLabel: 'target', end: 225,
       steps: [
         { t: 'Pour gently to [[53]] g.', at: 0 },
@@ -315,8 +293,7 @@
       ],
       tip: 'No swirl. Drop to 92°C only if it is still bitter.' },
 
-    { sec: 'try', brewer: 'v60', title: 'V60, 3 pours, stronger', badge: 'to try', badgeClass: 'try',
-      coffee: 27, water: 300, temp: '95°C', clicks: '14', time: '3:15-3:45', timeLabel: 'target', end: 225,
+    { brewer: 'v60', title: 'V60, 3 pours, stronger', coffee: 27, water: 300, temp: '95°C', clicks: '14', time: '3:15-3:45', timeLabel: 'target', end: 225,
       steps: [
         { t: 'Bloom with [[80]] g and wait.', at: 0 },
         { t: 'Pour to [[190]] g.', at: 60 },
@@ -324,8 +301,7 @@
       ],
       tip: 'Go 1 click coarser if it passes 4:00.' },
 
-    { log: true, sec: 'try', brewer: 'aeropress', title: 'AeroPress, inverted, smaller dose', badge: 'to try', badgeClass: 'try',
-      note: 'The 5/5 recipe scaled to two-thirds.',
+    { log: true, brewer: 'aeropress', title: 'AeroPress, inverted, smaller dose', note: 'The first AeroPress recipe, scaled to two-thirds.',
       coffee: 20, water: 100, temp: '92°C', clicks: '26', time: '1:00', timeLabel: 'steep', end: 90,
       steps: [
         { t: 'Rinse the filter.' },
@@ -334,8 +310,7 @@
       ],
       tip: 'Makes about [[60]] g; add 60-100 g hot water for a full cup.' },
 
-    { sec: 'try', brewer: 'aeropress', title: 'AeroPress, 2022 championship recipe', badge: 'to try', badgeClass: 'try',
-      note: 'Inverted, then diluted. Water below is the total after dilution.',
+    { brewer: 'aeropress', title: 'AeroPress, 2022 championship recipe', note: 'Inverted, then diluted. Water below is the total after dilution.',
       coffee: 18, water: 150, temp: '90°C', clicks: '26', time: '1:30', timeLabel: 'flip', end: 130,
       steps: [
         { t: 'Pour [[94]] g and stir gently 35 times.', at: 0 },
@@ -346,8 +321,7 @@
       ],
       tip: 'For a stronger cup, stop at [[110]]-[[120]] g. 26 clicks is a starting guess; the original uses a coarse, sifted grind.' },
 
-    { sec: 'try', brewer: 'v60', size: '450', title: 'V60, 450 g', badge: 'to try', badgeClass: 'try',
-      note: 'Near the limit for a size 02.',
+    { brewer: 'v60', size: '450', title: 'V60, 450 g', note: 'Near the limit for a size 02.',
       coffee: 32, water: 450, temp: '95°C', clicks: '17', time: '~3:45', timeLabel: 'target', end: 225,
       steps: [
         { t: 'Bloom to [[64]] g.', at: 0 },
@@ -373,8 +347,7 @@
     batches.forEach(function (z) {
       var large = z.water >= 600;
       recipes.push({
-        sec: 'try', brewer: b.brewer, size: z.size, title: b.name + ', ' + z.label, badge: 'to try', badgeClass: 'try',
-        note: b.brewer === 'flat' && large ? 'Check that the dripper holds this much.' : '',
+        brewer: b.brewer, size: z.size, title: b.name + ', ' + z.label, note: b.brewer === 'flat' && large ? 'Check that the dripper holds this much.' : '',
         coffee: z.coffee, water: z.water, temp: b.temp, clicks: b.clicks[z.size] || b.clicks.large,
         time: large ? (b.largeTime || '4:30-5:30') : (z.size === 'cup' ? '~3:00' : '~3:45'), timeLabel: 'target',
         end: large ? (b.largeEnd || 300) : (z.size === 'cup' ? 180 : 225),
@@ -387,14 +360,14 @@
   });
 
   // ---------- Roast ----------
-  // Medium uses the recipes exactly as written above. Light and dark start from them as "to try",
-  // unrated, with grind, temperature and pour-over target time shifted. Tune the offsets from the brew log.
+  // Medium uses the recipes exactly as written above. Light and dark start from them
+  // with grind, temperature and pour-over target time shifted. Tune the offsets from the brew log.
   var roasts = [
     { id: 'light', name: 'Light', clicks: -2, temp: 1, secs: 15,
-      note: 'Starting points, not rated: 2 clicks finer, 1°C hotter, a slightly longer draw-down than medium.' },
+      note: 'Starting points, not tested yet: 2 clicks finer, 1°C hotter, a slightly longer draw-down than medium.' },
     { id: 'medium', name: 'Medium', clicks: 0, temp: 0, secs: 0, note: '' },
     { id: 'dark', name: 'Dark', clicks: 3, temp: -4, secs: -15,
-      note: 'Starting points, not rated: 3 clicks coarser, 4°C cooler, a slightly shorter draw-down than medium.' }
+      note: 'Starting points, not tested yet: 3 clicks coarser, 4°C cooler, a slightly shorter draw-down than medium.' }
   ];
   var roast = roasts[1];
   try {
@@ -411,14 +384,12 @@
     recipes = recipes.map(function (r) {
       var c = {}, k;
       for (k in r) c[k] = r[k];
-      c.sec = 'try'; c.badge = 'to try'; c.badgeClass = 'try';
       if (r.log) c.note = '';
       c.clicks = String(parseInt(r.clicks, 10) + roast.clicks);
       c.temp = Math.round(parseFloat(r.temp) + roast.temp) + '°C';
       if (r.brewer !== 'aeropress') { c.time = shiftTime(r.time, roast.secs); c.end = Math.max(60, r.end + roast.secs); }
       return c;
     });
-    document.querySelector('#best .lead').textContent = 'Nothing rated yet for this roast. Start from To try.';
   }
   (function () {
     var line = document.getElementById('beans'), seg = document.createElement('div');
@@ -478,7 +449,7 @@
       return '<li>' + esc(amt(s.t, 1)) + (s.at != null ? '<span class="at">' + fmtTime(s.at) + '</span>' : '') + '</li>';
     }).join('');
     card.innerHTML =
-      '<div class="row"><h3>' + esc(r.title) + '</h3><span class="badge ' + r.badgeClass + '">' + esc(r.badge) + '</span></div>' +
+      '<div class="row"><h3>' + esc(r.title) + '</h3></div>' +
       (r.note ? '<p class="note">' + esc(amt(r.note, 1)) + '</p>' : '') +
       '<div class="stats">' + statsHtml(r, 1) + '</div>' +
       '<ol class="plain-steps">' + steps + '</ol>' +
@@ -488,7 +459,7 @@
     return card;
   }
   recipes.forEach(function (r) {
-    document.querySelector('#' + r.sec + ' .cards').appendChild(buildCard(r));
+    document.querySelector('#recipes .cards').appendChild(buildCard(r));
   });
 
   // ---------- Screen wake lock ----------
@@ -791,19 +762,19 @@
   function show(id) {
     var found = false;
     panels.forEach(function (p) { if (p.id === id) found = true; });
-    if (!found) id = 'best';
+    if (!found) id = 'recipes';
     panels.forEach(function (p) { p.hidden = p.id !== id; });
     tabs.forEach(function (t) { t.setAttribute('aria-selected', t.dataset.tab === id ? 'true' : 'false'); });
     try { localStorage.setItem('coffee-tab', id); } catch (e) {}
     window.scrollTo(0, 0);
   }
   tabs.forEach(function (t) { t.addEventListener('click', function () { show(t.dataset.tab); }); });
-  var startTab = 'best';
-  try { startTab = localStorage.getItem('coffee-tab') || 'best'; } catch (e) {}
+  var startTab = 'recipes';
+  try { startTab = localStorage.getItem('coffee-tab') || 'recipes'; } catch (e) {}
   show(startTab);
 
   // ---------- Brewer switches ----------
-  var defaults = { best: 'aeropress', try: 'v60' };
+  var defaults = { recipes: 'aeropress' };
   Object.keys(defaults).forEach(function (sectionId) {
     var section = document.getElementById(sectionId);
     var subs = section.querySelectorAll('.subtabs button[data-brewer]');
@@ -824,6 +795,7 @@
       var have = [];
       cards.forEach(function (c) { if (c.dataset.brewer === b) have.push(c.dataset.size); });
       var shown = have.indexOf(size) < 0 ? 'cup' : size;
+      if (sizes.length) sizes[0].parentNode.parentNode.hidden = have.filter(function (h, i) { return have.indexOf(h) === i; }).length < 2;
       sizes.forEach(function (s) {
         s.hidden = have.indexOf(s.dataset.size) < 0;
         s.setAttribute('aria-selected', s.dataset.size === shown ? 'true' : 'false');
