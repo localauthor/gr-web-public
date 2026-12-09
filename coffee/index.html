@@ -118,21 +118,25 @@
   .curbox { border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; margin-top: 14px; background: var(--card); }
   .currow { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
   .curlbl { font-size: .78rem; color: var(--muted); margin: 0; text-transform: uppercase; letter-spacing: .5px; }
-  .elapsedlbl { font-size: .8rem; color: var(--muted); margin: 0; font-variant-numeric: tabular-nums; }
-  .curtxt { font-size: 1.35rem; font-weight: 700; margin: 2px 0 10px; }
+  .elapsedlbl { font-size: .9rem; color: var(--muted); margin: 0; font-variant-numeric: tabular-nums; }
+  .curmain { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin: 2px 0 10px; }
+  .curtxt { font-size: 1.35rem; font-weight: 700; margin: 0; }
   .bar2 { height: 6px; border-radius: 3px; background: var(--accent-soft); overflow: hidden; }
   .barfill { height: 100%; width: 0; background: var(--muted); transition: width .25s linear; }
   .nextbox {
-    display: flex; justify-content: space-between; align-items: center; gap: 12px;
-    background: var(--accent-soft); border-radius: 14px; padding: 16px; margin: 12px 0;
+    display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+    background: var(--accent-soft); border-radius: 10px; padding: 8px 12px; margin: 8px 0 12px; color: var(--accent);
   }
-  .nextlbl { font-size: .78rem; color: var(--accent); margin: 0; text-transform: uppercase; letter-spacing: .5px; }
-  .nexttxt { font-size: 1.35rem; font-weight: 700; margin: 2px 0 0; color: var(--accent); }
+  .nextcol { display: flex; gap: 8px; align-items: baseline; min-width: 0; }
+  .nextlbl { font-size: .75rem; margin: 0; text-transform: uppercase; letter-spacing: .5px; flex: 0 0 auto; }
+  .nexttxt { font-size: 1rem; font-weight: 700; margin: 0; }
+  .nextat { font-variant-numeric: tabular-nums; font-size: .9rem; margin: 0; flex: 0 0 auto; }
   .countcol { text-align: right; flex: 0 0 auto; }
-  .count { font-variant-numeric: tabular-nums; font-size: 3.2rem; font-weight: 700; line-height: 1; margin: 0; color: var(--accent); }
+  .count { font-variant-numeric: tabular-nums; font-size: 2.6rem; font-weight: 700; line-height: 1; margin: 0; color: var(--accent); }
   .sub { font-size: .75rem; color: var(--muted); margin: 4px 0 0; min-height: 1em; }
-  .nextbox.over .count { color: #b45309; }
-  @media (prefers-color-scheme: dark) { .nextbox.over .count { color: #f0b060; } }
+  .curbox.over .count { color: #b45309; }
+  @media (prefers-color-scheme: dark) { .curbox.over .count { color: #f0b060; } }
+  .elapsedlbl { margin-left: auto; align-self: center; }
   .result { background: var(--accent-soft); border-radius: 14px; padding: 16px; margin: 12px 0; }
   .reslbl { font-size: .78rem; color: var(--accent); margin: 0; text-transform: uppercase; letter-spacing: .5px; }
   .restime { font-variant-numeric: tabular-nums; font-size: 3rem; font-weight: 700; line-height: 1.1; margin: 2px 0 0; color: var(--accent); }
@@ -540,16 +544,18 @@
         '<button type="button" class="rs">reset</button>' +
         '<span class="hint">Grind and timing may need a small tweak.</span></div>' +
       '<div class="stats"></div>' +
-      '<div class="curbox"><div class="currow"><p class="curlbl">Current</p>' +
-        '<p class="elapsedlbl">Elapsed <span class="elapsed">0:00</span></p></div>' +
-        '<p class="curtxt"></p><div class="bar2"><div class="barfill"></div></div></div>' +
-      '<div class="nextbox"><div class="nextcol"><p class="nextlbl">Next</p><p class="nexttxt"></p></div>' +
+      '<div class="curbox"><p class="curlbl">Current</p>' +
+        '<div class="curmain"><p class="curtxt"></p>' +
         '<div class="countcol"><p class="count">Ready</p><p class="sub"></p></div></div>' +
+        '<div class="bar2"><div class="barfill"></div></div></div>' +
+      '<div class="nextbox"><div class="nextcol"><p class="nextlbl">Next</p><p class="nexttxt"></p></div>' +
+        '<p class="nextat"></p></div>' +
       '<div class="result" hidden><p class="reslbl">Total brew time</p><p class="restime"></p>' +
         '<p class="restarget"></p><p class="reshint"></p><p class="logline"></p>' +
         '<button type="button" class="copy">Copy for log</button></div>' +
       '<div class="btns"><button type="button" class="go">Start</button>' +
-        '<button type="button" class="rst">Reset</button></div>' +
+        '<button type="button" class="rst">Reset</button>' +
+        '<p class="elapsedlbl">Elapsed <span class="elapsed">0:00</span></p></div>' +
       '<p class="sect">All steps</p><ul class="steps"></ul>' +
       '<p class="tip"></p>';
     brewBody.querySelector('h2').textContent = r.title + (bags.length > 1 ? ' · ' + bag.name : '');
@@ -558,7 +564,7 @@
     var q = function (sel) { return brewBody.querySelector(sel); };
     var goBtn = q('.go'), copyBtn = q('.copy'), resultEl = q('.result'), nextBox = q('.nextbox');
     var curTxt = q('.curtxt'), barFill = q('.barfill'), elapsedEl = q('.elapsed');
-    var countEl = q('.count'), subEl = q('.sub'), nextLblEl = q('.nextlbl'), nextTxtEl = q('.nexttxt');
+    var countEl = q('.count'), subEl = q('.sub'), nextLblEl = q('.nextlbl'), nextTxtEl = q('.nexttxt'), nextAtEl = q('.nextat'), curBox = q('.curbox');
     var resTime = q('.restime'), resTarget = q('.restarget'), resHint = q('.reshint'), logLine = q('.logline');
 
     var stepEls = r.steps.map(function () {
@@ -619,7 +625,7 @@
       var showResult = finished && pourOver;
       resultEl.hidden = !showResult;
       nextBox.hidden = showResult;
-      nextBox.classList.remove('over');
+      curBox.classList.remove('over'); nextAtEl.textContent = '';
       elapsedEl.textContent = fmtTime(t);
 
       // Current card
@@ -648,10 +654,10 @@
         nextLblEl.textContent = 'Draw-down';
         nextTxtEl.textContent = 'Tap Drained when it stops dripping.';
         if (left > 0) { countEl.textContent = fmtTime(Math.ceil(left)); subEl.textContent = 'to target ' + fmtTime(r.end); }
-        else { countEl.textContent = '+' + fmtTime(Math.floor(-left)); subEl.textContent = 'over target'; nextBox.classList.add('over'); }
+        else { countEl.textContent = '+' + fmtTime(Math.floor(-left)); subEl.textContent = 'over target'; curBox.classList.add('over'); }
       } else if (nextIdx >= 0) {
         countEl.textContent = fmtTime(Math.ceil(r.steps[nextIdx].at - t)); subEl.textContent = 'to next step';
-        nextLblEl.textContent = 'Next'; nextTxtEl.textContent = stepText(nextIdx);
+        nextLblEl.textContent = 'Next'; nextTxtEl.textContent = stepText(nextIdx); nextAtEl.textContent = fmtTime(r.steps[nextIdx].at);
       } else {
         countEl.textContent = fmtTime(Math.ceil(r.end - t)); subEl.textContent = 'to finish';
         nextLblEl.textContent = 'Finish'; nextTxtEl.textContent = 'Done at about ' + fmtTime(r.end);
