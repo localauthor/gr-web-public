@@ -35,11 +35,11 @@
   header { background: var(--head); color: var(--head-ink); padding: calc(env(safe-area-inset-top) + 20px) 20px 14px; }
   header h1 { margin: 0; font-size: 1.5rem; letter-spacing: .2px; }
   header p { margin: 2px 0 0; font-size: .85rem; opacity: .7; }
-  header #beans { opacity: 1; margin-top: 10px; }
-  header .seg { display: flex; border: 1px solid rgba(255,255,255,.3); border-radius: 999px; overflow: hidden; margin: 6px 0; max-width: 340px; }
-  header .seg button { flex: 1; border: 0; background: transparent; color: var(--head-ink); padding: 7px 0; font: inherit; font-size: .9rem; cursor: pointer; }
+  header #beans { opacity: 1; margin-top: 8px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font-size: .85rem; }
+  header .seg { display: inline-flex; border: 1px solid rgba(255,255,255,.3); border-radius: 999px; overflow: hidden; margin: 0; }
+  header .seg button { border: 0; background: transparent; color: var(--head-ink); padding: 3px 12px; font: inherit; font-size: .8rem; cursor: pointer; }
   header .seg button[aria-pressed="true"] { background: var(--head-ink); color: var(--head); font-weight: 700; }
-  header .roastnote { display: block; font-size: .85rem; opacity: .7; }
+  header .roastnote { flex-basis: 100%; font-size: .8rem; opacity: .7; }
   header select { font: inherit; max-width: 100%; border-radius: 8px; padding: 2px 6px; margin: 2px 6px 2px 0; }
   nav {
     position: sticky; top: 0; z-index: 5; display: flex; gap: 6px; overflow-x: auto;
@@ -176,7 +176,7 @@
 <header>
   <h1>Coffee Recipe Book</h1>
   <p>AeroPress · Hario V60 · Able Kone · Melitta #4 · Baratza Encore · updated 27 Nov 2026</p>
-  <p id="beans">Medium roast. For other beans, adjust the grind first.</p>
+  <p id="beans">Roast: medium</p>
 </header>
 
 <nav role="tablist" aria-label="Sections">
@@ -391,10 +391,10 @@
   // unrated, with grind, temperature and pour-over target time shifted. Tune the offsets from the brew log.
   var roasts = [
     { id: 'light', name: 'Light', clicks: -2, temp: 1, secs: 15,
-      note: 'Light roast: 2 clicks finer, 1°C hotter, draw-down a little longer than medium. Starting points, not rated.' },
-    { id: 'medium', name: 'Medium', clicks: 0, temp: 0, secs: 0, note: 'Medium roast: the recipes as you rated them.' },
+      note: 'Starting points, not rated: 2 clicks finer, 1°C hotter, a slightly longer draw-down than medium.' },
+    { id: 'medium', name: 'Medium', clicks: 0, temp: 0, secs: 0, note: '' },
     { id: 'dark', name: 'Dark', clicks: 3, temp: -4, secs: -15,
-      note: 'Dark roast: 3 clicks coarser, 4°C cooler, draw-down a little shorter than medium. Starting points, not rated.' }
+      note: 'Starting points, not rated: 3 clicks coarser, 4°C cooler, a slightly shorter draw-down than medium.' }
   ];
   var roast = roasts[1];
   try {
@@ -433,10 +433,12 @@
       });
       seg.appendChild(bt);
     });
-    line.textContent = 'Roast of your beans';
+    line.textContent = 'Roast';
     line.appendChild(seg);
-    var n = document.createElement('span'); n.className = 'roastnote'; n.textContent = roast.note + ' For other beans, adjust the grind first.';
-    line.appendChild(n);
+    if (roast.note) {
+      var n = document.createElement('span'); n.className = 'roastnote'; n.textContent = roast.note;
+      line.appendChild(n);
+    }
   })();
 
   // ---------- Helpers ----------
