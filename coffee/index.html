@@ -39,6 +39,9 @@
   header .seg { display: inline-flex; border: 1px solid rgba(255,255,255,.3); border-radius: 999px; overflow: hidden; margin: 0; }
   header .seg button { border: 0; background: transparent; color: var(--head-ink); padding: 3px 12px; font: inherit; font-size: .8rem; cursor: pointer; }
   header .seg button[aria-pressed="true"] { background: var(--head-ink); color: var(--head); font-weight: 700; }
+  header label { display: inline-flex; align-items: center; gap: 6px; }
+  header select { background: transparent; color: var(--head-ink); border: 1px solid rgba(255,255,255,.3); border-radius: 999px; padding: 3px 10px; font: inherit; font-size: .8rem; }
+  header select option { color: #000; }
   header .roastnote { flex-basis: 100%; font-size: .8rem; opacity: .7; }
   header select { font: inherit; max-width: 100%; border-radius: 8px; padding: 2px 6px; margin: 2px 6px 2px 0; }
   nav {
@@ -169,7 +172,6 @@
 
 <header>
   <h1>Coffee Recipe Book</h1>
-  <p>AeroPress · Hario V60 · Able Kone · Melitta #4 · Baratza Encore · updated 9 Dec 2026</p>
   <p id="beans">Roast: medium</p>
 </header>
 
@@ -182,7 +184,6 @@
 <main>
 
 <section id="recipes">
-  <p class="lead">Sizes are grams of water.</p>
   <div class="subtabs" role="tablist" aria-label="Brewer">
     <button role="tab" aria-selected="true" data-brewer="aeropress">AeroPress</button>
     <button role="tab" aria-selected="false" data-brewer="v60">V60</button>
@@ -192,9 +193,9 @@
   <div>
     <div class="subtabs sizes" role="tablist" aria-label="Size">
       <button role="tab" aria-selected="true" data-size="cup">1 cup</button>
-      <button role="tab" aria-selected="false" data-size="450">450</button>
-      <button role="tab" aria-selected="false" data-size="600">600</button>
-      <button role="tab" aria-selected="false" data-size="750">750</button>
+      <button role="tab" aria-selected="false" data-size="450">450g</button>
+      <button role="tab" aria-selected="false" data-size="600">600g</button>
+      <button role="tab" aria-selected="false" data-size="750">750g</button>
     </div>
   </div>
   <div class="cards"></div>
@@ -229,7 +230,7 @@
   <article class="card">
     <ul class="plain">
       <li><strong>Baratza Encore:</strong> V60 has worked at 14-19 clicks, AeroPress espresso-style at 14, AeroPress inverted at 26.</li>
-      <li><strong>Hario Skerton Pro:</strong> 3 clicks from the bottom stalled the V60 (over 4:00, muddy). Try 5-6 clicks from the bottom. Settings do not match the Encore's.</li>
+      <li><strong>Hario Skerton Pro:</strong> Counted in clicks from the bottom. In Encore clicks: 1 = 12-14, 2 = 15-18, 3 = 19-21, 4 = 22-25, 5 = 26-28, 6 = 29-32, 7 = 33-35, 8 = 36-39, 9 = 40. One step is about 3 Encore clicks. Setting 3 stalled one V60 with an earlier bean (over 4:00, muddy).</li>
       <li><strong>V60 size 02:</strong> Comfortable up to about 35 g of coffee and 450 g of water; these are approximate. For more, brew in two batches or use a 03.</li>
       <li><strong>Able Kone:</strong> Reusable metal filter. Not dialed in yet; grind settings are estimates.</li>
       <li><strong>Melitta #4:</strong> Unbranded cone dripper with a narrow base. Not dialed in yet; check how much coffee it holds before a large batch.</li>
@@ -300,15 +301,6 @@
         { t: 'Pour to [[300]] g.', at: 90 }
       ],
       tip: 'Go 1 click coarser if it passes 4:00.' },
-
-    { log: true, brewer: 'aeropress', title: 'AeroPress, inverted, smaller dose', note: 'The first AeroPress recipe, scaled to two-thirds.',
-      coffee: 20, water: 100, temp: '92°C', clicks: '26', time: '1:00', timeLabel: 'steep', end: 90,
-      steps: [
-        { t: 'Rinse the filter.' },
-        { t: 'Pour all [[100]] g of water, stir right away, start the timer.', at: 0 },
-        { t: 'Start plunging; plunge for 30 s.', at: 60 }
-      ],
-      tip: 'Makes about [[60]] g; add 60-100 g hot water for a full cup.' },
 
     { brewer: 'aeropress', title: 'AeroPress, 2022 championship recipe', note: 'Inverted, then diluted. Water below is the total after dilution.',
       coffee: 18, water: 150, temp: '90°C', clicks: '26', time: '1:30', timeLabel: 'flip', end: 130,
@@ -391,6 +383,44 @@
       return c;
     });
   }
+  // ---------- Grinder ----------
+  // Recipes are written in Baratza Encore clicks. The Skerton Pro setting is the one whose Encore range holds that number.
+  var skerton = [[12, 14], [15, 18], [19, 21], [22, 25], [26, 28], [29, 32], [33, 35], [36, 39], [40, 40]];
+  function skSetting(n) {
+    for (var i = 0; i < skerton.length; i++) if (n <= skerton[i][1]) return i + 1;
+    return skerton.length;
+  }
+  var grinders = [{ id: 'encore', name: 'Encore' }, { id: 'skerton', name: 'Skerton' }];
+  var grinder = grinders[0];
+  try {
+    var savedGrinder = localStorage.getItem('coffee-grinder');
+    grinders.forEach(function (g) { if (g.id === savedGrinder) grinder = g; });
+  } catch (e) {}
+  // Wording about clicks, for the Skerton: a step there is about 3 Encore clicks.
+  function gtxt(t) {
+    if (grinder.id !== 'skerton' || !t) return t;
+    return t.replace(/\s*Try \d+ clicks[^.]*\./, '')
+      .replace(/\b\d+(?:-\d+)? clicks? (coarser|finer)/g, '1 step $1')
+      .replace(/\b(\d+) clicks\b/g, function (m, n, off, str) {
+        var w = 'setting ' + skSetting(+n);
+        return off === 0 || /[.!?]\s$/.test(str.slice(0, off)) ? 'S' + w.slice(1) : w;
+      });
+  }
+  if (grinder.id === 'skerton') {
+    recipes = recipes.map(function (r) {
+      var c = {}, k;
+      for (k in r) c[k] = r[k];
+      c.clicks = String(skSetting(parseInt(r.clicks, 10)));
+      c.clickLabel = 'skerton clicks';
+      if (r.note) c.note = gtxt(r.note);
+      if (r.tip) c.tip = gtxt(r.tip);
+      return c;
+    });
+    roasts.forEach(function (b) { b.note = gtxt(b.note); });
+    var dialLead = document.querySelector('#dial .lead');
+    dialLead.textContent += ' On the Skerton, one step is about 3 Encore clicks, so "1-2 clicks" means 1 step.';
+  }
+
   (function () {
     var line = document.getElementById('beans'), seg = document.createElement('div');
     seg.className = 'seg'; seg.setAttribute('role', 'group'); seg.setAttribute('aria-label', 'Roast of your beans');
@@ -406,6 +436,17 @@
     });
     line.textContent = 'Roast';
     line.appendChild(seg);
+    var gl = document.createElement('label'); gl.textContent = 'Grinder';
+    var gs = document.createElement('select'); gs.setAttribute('aria-label', 'Grinder');
+    grinders.forEach(function (g) {
+      var o = document.createElement('option'); o.value = g.id; o.textContent = g.name; o.selected = g === grinder; gs.appendChild(o);
+    });
+    gs.addEventListener('change', function () {
+      try { localStorage.setItem('coffee-grinder', gs.value); } catch (e) {}
+      location.reload();
+    });
+    gl.appendChild(gs);
+    line.appendChild(gl);
     if (roast.note) {
       var n = document.createElement('span'); n.className = 'roastnote'; n.textContent = roast.note;
       line.appendChild(n);
@@ -435,7 +476,7 @@
     return '<div class="stat"><b>' + Math.round(r.water * f) + ' g</b><span class="lbl">water</span></div>' +
            '<div class="stat"><b>' + esc(r.temp) + '</b><span class="lbl">temp</span></div>' +
            '<div class="stat"><b>' + Math.round(r.coffee * f) + ' g</b><span class="lbl">coffee</span></div>' +
-           '<div class="stat"><b>' + esc(r.clicks) + '</b><span class="lbl">encore clicks</span></div>' +
+           '<div class="stat"><b>' + esc(r.clicks) + '</b><span class="lbl">' + esc(r.clickLabel || 'encore clicks') + '</span></div>' +
            '<div class="stat"><b>' + esc(r.time) + '</b><span class="lbl">' + esc(r.timeLabel) + '</span></div>';
   }
 
@@ -653,12 +694,12 @@
       if (showResult) {
         resTime.textContent = fmtTime(finalTime);
         resTarget.textContent = 'Target ' + r.time;
-        resHint.textContent = finalTime > win.hi ? 'Slow. If it tasted bitter or muddy, try 1-2 clicks coarser.'
-          : finalTime < win.lo ? 'Fast. If it tasted thin or sour, try 1-2 clicks finer.'
+        resHint.textContent = finalTime > win.hi ? gtxt('Slow. If it tasted bitter or muddy, try 1-2 clicks coarser.')
+          : finalTime < win.lo ? gtxt('Fast. If it tasted thin or sour, try 1-2 clicks finer.')
           : 'In range. If you liked the cup, keep these settings.';
         var parts = [r.title];
         parts.push(roast.name + ' roast');
-        parts.push(Math.round(r.coffee * factor) + ' g', Math.round(r.water * factor) + ' g', r.temp, r.clicks + ' clicks', fmtTime(finalTime));
+        parts.push(Math.round(r.coffee * factor) + ' g', Math.round(r.water * factor) + ' g', r.temp, grinder.name + ' ' + r.clicks + ' clicks', fmtTime(finalTime));
         logLine.textContent = parts.join(' · ');
       }
 
