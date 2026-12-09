@@ -114,7 +114,12 @@
     border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 8px;
     min-width: 36px; height: 34px; font: inherit; font-size: 1.1rem; cursor: pointer;
   }
-  .scale .dose { min-width: 3ch; text-align: center; font-weight: 700; font-size: 1.1rem; }
+  .scale .dose {
+    width: 4.2ch; box-sizing: content-box; text-align: center; font-weight: 700; font-size: 1.1rem; height: 34px; padding: 0 6px;
+    border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); font-family: inherit;
+    -moz-appearance: textfield; appearance: textfield;
+  }
+  .scale .dose::-webkit-outer-spin-button, .scale .dose::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
   .scale .hint { color: var(--muted); font-size: .8rem; flex-basis: 100%; }
   .sect { font-size: .78rem; color: var(--muted); margin: 18px 0 4px; text-transform: uppercase; letter-spacing: .5px; }
   .curbox { border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; margin-top: 14px; background: var(--card); }
@@ -565,9 +570,7 @@
     brewBody.innerHTML =
       '<h2></h2>' +
       '<div class="scale"><span class="lbl">Coffee</span>' +
-        '<button type="button" class="dec" aria-label="Less coffee">−</button>' +
-        '<span class="dose"></span><span class="lbl">g</span>' +
-        '<button type="button" class="inc" aria-label="More coffee">+</button>' +
+        '<input type="number" class="dose" inputmode="numeric" min="5" max="80" step="1" aria-label="Coffee in grams"><span class="lbl">g</span>' +
         '<button type="button" class="rs">reset</button>' +
         '<span class="hint">Grind and timing may need a small tweak.</span></div>' +
       '<div class="stats"></div>' +
@@ -604,7 +607,7 @@
 
     function render() {
       var dose = Math.round(r.coffee * factor);
-      doseEl.textContent = dose;
+      doseEl.value = dose;
       statsEl.innerHTML = statsHtml(r, factor);
       tipEl.textContent = r.tip ? amt(r.tip, factor) : '';
       tipEl.hidden = !r.tip;
@@ -621,10 +624,15 @@
       refresh();
     }
     function setDose(d) { if (started) return; d = Math.max(5, Math.min(80, d)); factor = d / r.coffee; render(); }
-    brewBody.querySelector('.dec').addEventListener('click', function () { setDose(Math.round(r.coffee * factor) - 1); });
-    brewBody.querySelector('.inc').addEventListener('click', function () { setDose(Math.round(r.coffee * factor) + 1); });
+    // Apply a typed dose when the box loses focus or Enter is pressed; an empty or invalid entry goes back to the current dose.
+    doseEl.addEventListener('change', function () {
+      var v = Math.round(parseFloat(doseEl.value));
+      if (isNaN(v)) render(); else setDose(v);
+    });
+    doseEl.addEventListener('keydown', function (e) { if (e.key === 'Enter') doseEl.blur(); });
+    doseEl.addEventListener('focus', function () { doseEl.select(); });
     brewBody.querySelector('.rs').addEventListener('click', function () { setDose(r.coffee); });
-    var scaleBtns = brewBody.querySelectorAll('.scale button');
+    var scaleBtns = brewBody.querySelectorAll('.scale button, .scale input');
 
     // Timer
     var startedAt = 0, elapsedBase = 0, tick = null, fired = {}, finished = false, started = false, finalTime = 0;
