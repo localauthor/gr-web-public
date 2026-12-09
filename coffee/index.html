@@ -35,6 +35,11 @@
   header { background: var(--head); color: var(--head-ink); padding: calc(env(safe-area-inset-top) + 20px) 20px 14px; }
   header h1 { margin: 0; font-size: 1.5rem; letter-spacing: .2px; }
   header p { margin: 2px 0 0; font-size: .85rem; opacity: .7; }
+  header #beans { opacity: 1; margin-top: 10px; }
+  header .seg { display: flex; border: 1px solid rgba(255,255,255,.3); border-radius: 999px; overflow: hidden; margin: 6px 0; max-width: 340px; }
+  header .seg button { flex: 1; border: 0; background: transparent; color: var(--head-ink); padding: 7px 0; font: inherit; font-size: .9rem; cursor: pointer; }
+  header .seg button[aria-pressed="true"] { background: var(--head-ink); color: var(--head); font-weight: 700; }
+  header .roastnote { display: block; font-size: .85rem; opacity: .7; }
   header select { font: inherit; max-width: 100%; border-radius: 8px; padding: 2px 6px; margin: 2px 6px 2px 0; }
   nav {
     position: sticky; top: 0; z-index: 5; display: flex; gap: 6px; overflow-x: auto;
@@ -171,7 +176,7 @@
 <header>
   <h1>Coffee Recipe Book</h1>
   <p>AeroPress · Hario V60 · Able Kone · Melitta #4 · Baratza Encore · updated 27 Nov 2026</p>
-  <p id="beans">Beans: Löfbergs medium roast. For other beans, adjust the grind first.</p>
+  <p id="beans">Medium roast. For other beans, adjust the grind first.</p>
 </header>
 
 <nav role="tablist" aria-label="Sections">
@@ -381,50 +386,58 @@
     });
   });
 
-  // ---------- Beans ----------
-  // The first bag uses the recipes exactly as written above. Each later bag starts with all of them
-  // under "To try", unrated, and records only what differs, keyed by recipe title, for example:
-  //   { id: 'newbag', name: 'Roaster, bean name', changes: {
-  //       'AeroPress, inverted': { sec: 'best', badge: '4.5 / 5', badgeClass: '', clicks: '24', note: '...' } } }
-  // A change to a recipe above also reaches later bags that have not overridden that field.
-  var bags = [
-    { id: 'lofbergs', name: 'Löfbergs medium roast' },
-    { id: 'capriSette', name: 'CapriSette Crema, medium roast' }
+  // ---------- Roast ----------
+  // Medium uses the recipes exactly as written above. Light and dark start from them as "to try",
+  // unrated, with grind, temperature and pour-over target time shifted. Tune the offsets from the brew log.
+  var roasts = [
+    { id: 'light', name: 'Light', clicks: -2, temp: 1, secs: 15,
+      note: 'Light roast: 2 clicks finer, 1°C hotter, draw-down a little longer than medium. Starting points, not rated.' },
+    { id: 'medium', name: 'Medium', clicks: 0, temp: 0, secs: 0, note: 'Medium roast: the recipes as you rated them.' },
+    { id: 'dark', name: 'Dark', clicks: 3, temp: -4, secs: -15,
+      note: 'Dark roast: 3 clicks coarser, 4°C cooler, draw-down a little shorter than medium. Starting points, not rated.' }
   ];
-  var bag = bags[0];
+  var roast = roasts[1];
   try {
-    var savedBag = localStorage.getItem('coffee-bag');
-    bags.forEach(function (b) { if (b.id === savedBag) bag = b; });
+    var savedRoast = localStorage.getItem('coffee-roast');
+    roasts.forEach(function (b) { if (b.id === savedRoast) roast = b; });
   } catch (e) {}
-  if (bag !== bags[0]) {
+  function shiftTime(str, d) {
+    return str.replace(/(\d+):(\d\d)/g, function (_, m, sec) {
+      var t = Math.max(0, +m * 60 + +sec + d);
+      return Math.floor(t / 60) + ':' + (t % 60 < 10 ? '0' : '') + (t % 60);
+    });
+  }
+  if (roast.id !== 'medium') {
     recipes = recipes.map(function (r) {
-      var c = {}, k, over = (bag.changes || {})[r.title] || {};
+      var c = {}, k;
       for (k in r) c[k] = r[k];
       c.sec = 'try'; c.badge = 'to try'; c.badgeClass = 'try';
       if (r.log) c.note = '';
-      for (k in over) c[k] = over[k];
+      c.clicks = String(parseInt(r.clicks, 10) + roast.clicks);
+      c.temp = Math.round(parseFloat(r.temp) + roast.temp) + '°C';
+      if (r.brewer !== 'aeropress') { c.time = shiftTime(r.time, roast.secs); c.end = Math.max(60, r.end + roast.secs); }
       return c;
     });
-    var rated = recipes.some(function (r) { return r.sec === 'best'; });
-    document.querySelector('#best .lead').textContent =
-      rated ? 'Best so far with these beans.' : 'Nothing rated yet for these beans. Start from To try.';
+    document.querySelector('#best .lead').textContent = 'Nothing rated yet for this roast. Start from To try.';
   }
-  if (bags.length > 1) {
-    var line = document.getElementById('beans'), pick = document.createElement('select');
-    pick.setAttribute('aria-label', 'Beans');
-    bags.forEach(function (b) {
-      var o = document.createElement('option');
-      o.value = b.id; o.textContent = b.name; o.selected = b === bag;
-      pick.appendChild(o);
+  (function () {
+    var line = document.getElementById('beans'), seg = document.createElement('div');
+    seg.className = 'seg'; seg.setAttribute('role', 'group'); seg.setAttribute('aria-label', 'Roast of your beans');
+    roasts.forEach(function (b) {
+      var bt = document.createElement('button');
+      bt.type = 'button'; bt.textContent = b.name; bt.setAttribute('aria-pressed', b === roast ? 'true' : 'false');
+      bt.addEventListener('click', function () {
+        if (b === roast) return;
+        try { localStorage.setItem('coffee-roast', b.id); } catch (e) {}
+        location.reload();
+      });
+      seg.appendChild(bt);
     });
-    pick.addEventListener('change', function () {
-      try { localStorage.setItem('coffee-bag', pick.value); } catch (e) {}
-      location.reload();
-    });
-    line.textContent = 'Beans: ';
-    line.appendChild(pick);
-    line.appendChild(document.createTextNode('For other beans, adjust the grind first.'));
-  }
+    line.textContent = 'Roast of your beans';
+    line.appendChild(seg);
+    var n = document.createElement('span'); n.className = 'roastnote'; n.textContent = roast.note + ' For other beans, adjust the grind first.';
+    line.appendChild(n);
+  })();
 
   // ---------- Helpers ----------
   function fmtTime(s) {
@@ -558,7 +571,7 @@
         '<p class="elapsedlbl">Elapsed <span class="elapsed">0:00</span></p></div>' +
       '<p class="sect">All steps</p><ul class="steps"></ul>' +
       '<p class="tip"></p>';
-    brewBody.querySelector('h2').textContent = r.title + (bags.length > 1 ? ' · ' + bag.name : '');
+    brewBody.querySelector('h2').textContent = r.title + ' · ' + roast.name + ' roast';
     var doseEl = brewBody.querySelector('.dose'), statsEl = brewBody.querySelector('.stats');
     var stepsEl = brewBody.querySelector('.steps'), tipEl = brewBody.querySelector('.tip');
     var q = function (sel) { return brewBody.querySelector(sel); };
@@ -671,7 +684,7 @@
           : finalTime < win.lo ? 'Fast. If it tasted thin or sour, try 1-2 clicks finer.'
           : 'In range. If you liked the cup, keep these settings.';
         var parts = [r.title];
-        if (bags.length > 1) parts.push(bag.name);
+        parts.push(roast.name + ' roast');
         parts.push(Math.round(r.coffee * factor) + ' g', Math.round(r.water * factor) + ' g', r.temp, r.clicks + ' clicks', fmtTime(finalTime));
         logLine.textContent = parts.join(' · ');
       }
