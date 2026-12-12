@@ -1,6 +1,54 @@
 {
- "generated": "2026-12-10T06:01:58+02:00",
+ "generated": "2026-12-12T06:02:10+02:00",
  "issues": [
+  {
+   "title": "Daily Digest [Dec 12]",
+   "delivered": "2026-12-12",
+   "articles": [
+    {
+     "title": "Patricia Lockwood: Diary: My Booker Year",
+     "source": "London Review of Books",
+     "url": "https://www.lrb.co.uk/the-paper/v48/n22/patricia-lockwood/diary",
+     "read": false
+    },
+    {
+     "title": "Colm Tóibín: Like a Radio Crackle",
+     "source": "London Review of Books",
+     "url": "https://www.lrb.co.uk/the-paper/v48/n22/colm-toibin/like-a-radio-crackle",
+     "read": false
+    },
+    {
+     "title": "The Weird and Wonderful Victorian Comedy of Jerome K. Jerome",
+     "source": "Literary Hub",
+     "url": "https://lithub.com/the-weird-and-wonderful-victorian-comedy-of-jerome-k-jerome/",
+     "read": false
+    },
+    {
+     "title": "Objects of Desire by Celia Paul review – an artist takes stock in Venice",
+     "source": "Guardian Books",
+     "url": "https://www.theguardian.com/books/2026/dec/11/objects-of-desire-by-celia-paul-review-an-artist-takes-stock-in-venice",
+     "read": false
+    },
+    {
+     "title": "Voyage to Monticello",
+     "source": "Public Books",
+     "url": "https://www.publicbooks.org/voyage-to-monticello/",
+     "read": false
+    },
+    {
+     "title": "Skiing in the tracks of the heroes of Telemark in Norway",
+     "source": "Guardian Travel",
+     "url": "https://www.theguardian.com/travel/2026/dec/09/skiing-norway-heroes-of-telemark-gausta-resort",
+     "read": false
+    },
+    {
+     "title": "The vindication of Ernst Mach?",
+     "source": "Aeon",
+     "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
+     "read": false
+    }
+   ]
+  },
   {
    "title": "Daily Digest [Dec 10]",
    "delivered": "2026-12-10",
