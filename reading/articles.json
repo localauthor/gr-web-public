@@ -1,6 +1,150 @@
 {
- "generated": "2026-12-13T06:00:46+02:00",
+ "generated": "2026-12-14T06:01:38+02:00",
  "issues": [
+  {
+   "title": "The New Yorker Magazine [Dec 14]",
+   "delivered": "2026-12-14",
+   "articles": [
+    {
+     "title": "Jannis Kounellis Made the Disposable Beautiful",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/culture/goings-on/jannis-kounellis-made-the-disposable-beautiful",
+     "read": false
+    },
+    {
+     "title": "A Brazilian Restaurant Showcases the Ingredients of the Amazon",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/culture/the-food-scene/a-brazilian-restaurant-showcases-the-ingredients-of-the-amazon",
+     "read": false
+    },
+    {
+     "title": "The Midterms Have Only Made Stephen Miller Meaner",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/14/the-midterms-have-only-made-stephen-miller-meaner",
+     "read": false
+    },
+    {
+     "title": "Claire Foy Reads the Fine Print",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/14/claire-foy-reads-the-fine-print",
+     "read": false
+    },
+    {
+     "title": "The Eternal Light of Akari",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/14/the-eternal-light-of-akari",
+     "read": false
+    },
+    {
+     "title": "Janja Garnbret Gets Pumped",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/14/janja-garnbret-gets-pumped",
+     "read": false
+    },
+    {
+     "title": "Saugerties’s Most Loyal—and Blubbery—Tourist",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/14/saugerties-most-loyal-and-blubbery-tourist",
+     "read": false
+    },
+    {
+     "title": "A Medicaid Fraud Scandal Ripples Through a Community",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/14/a-medicaid-fraud-scandal-ripples-through-a-community",
+     "read": false
+    },
+    {
+     "title": "Transplanting “Mrs. Dalloway” to Nigeria",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/14/transplanting-mrs-dalloway-to-nigeria",
+     "read": false
+    },
+    {
+     "title": "The Mar-a-Lago Profiteers",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/14/the-mar-a-lago-profiteers",
+     "read": false
+    },
+    {
+     "title": "Big Game",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/14/big-game",
+     "read": false
+    },
+    {
+     "title": "No, Of Course I Love Your Dog",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/14/no-of-course-i-love-your-dog",
+     "read": false
+    },
+    {
+     "title": "“The Tourist”",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/14/the-tourist-fiction-hala-alyan",
+     "read": false
+    },
+    {
+     "title": "The Strange Intimacy of Grand Theft Auto VI",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/14/the-strange-intimacy-of-grand-theft-auto-vi",
+     "read": false
+    },
+    {
+     "title": "How Short Can a Story Get?",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/14/american-flash-fiction-an-anthology-david-l-ulin-book-review",
+     "read": false
+    },
+    {
+     "title": "Briefly Noted",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/14/catch-the-devil-all-in-your-head-the-bridge-dams",
+     "read": false
+    },
+    {
+     "title": "The Painter Who Thought He Was God",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/14/the-painter-who-thought-he-was-god",
+     "read": false
+    },
+    {
+     "title": "The Eclectic Pleasures of Hong Kong Diner Food",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/14/the-eclectic-pleasures-of-hong-kong-diner-food",
+     "read": false
+    },
+    {
+     "title": "A Rising Generation of Musicians Reimagines the Baroque",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/14/a-rising-generation-of-musicians-reimagines-the-baroque",
+     "read": false
+    },
+    {
+     "title": "Julianne Moore Embraces Method Madness in “The Debut”",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/14/the-debut-movie-review",
+     "read": false
+    },
+    {
+     "title": "“Brood XIX”",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/14/brood-xix-ansel-elkins-poem",
+     "read": false
+    },
+    {
+     "title": "“Divided by One”",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/14/divided-by-one-forrest-gander-poem",
+     "read": false
+    },
+    {
+     "title": "The Crossword: Tuesday, December 1, 2026",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/puzzles-and-games-dept/crossword/2026/12/01",
+     "read": false
+    }
+   ]
+  },
   {
    "title": "Daily Digest [Dec 12]",
    "delivered": "2026-12-12",
