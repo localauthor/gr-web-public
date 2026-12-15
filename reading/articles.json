@@ -1,6 +1,54 @@
 {
- "generated": "2026-12-14T06:01:38+02:00",
+ "generated": "2026-12-15T06:02:14+02:00",
  "issues": [
+  {
+   "title": "Daily Digest [Dec 15]",
+   "delivered": "2026-12-15",
+   "articles": [
+    {
+     "title": "‘Where Bodies Are Destroyed’ (Claudio Lomnitz)",
+     "source": "New York Review of Books",
+     "url": "https://www.nybooks.com/articles/2026/12/17/where-bodies-are-destroyed-witnesses-to-horror-sandra-romandia/",
+     "read": false
+    },
+    {
+     "title": "Sited on the Boundary (Will Heinrich)",
+     "source": "New York Review of Books",
+     "url": "https://www.nybooks.com/articles/2026/12/17/sited-on-the-boundary-beverly-buchanan/",
+     "read": false
+    },
+    {
+     "title": "Liberal absolutism",
+     "source": "Aeon",
+     "url": "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
+     "read": false
+    },
+    {
+     "title": "Stone cold classic: the shape-shifting genius of Nobel laureate Anne Carson",
+     "source": "Guardian Books",
+     "url": "https://www.theguardian.com/books/2026/dec/13/stone-cold-classic-the-shape-shifting-genius-of-nobel-laureate-anne-carson",
+     "read": false
+    },
+    {
+     "title": "Why We Need the Black Press",
+     "source": "Public Books",
+     "url": "https://www.publicbooks.org/why-we-need-the-black-press/",
+     "read": false
+    },
+    {
+     "title": "Call Me Brother: What a Men’s Liberation Newspaper Tells Us About Second-Wave Feminism",
+     "source": "Public Books",
+     "url": "https://www.publicbooks.org/brother-mens-liberation-newspaper-second-wave-feminism/",
+     "read": false
+    },
+    {
+     "title": "Scrabble Woman",
+     "source": "Harper’s Magazine",
+     "url": "https://harpers.org/archive/2026/12/scrabble-woman-anakana-schofield",
+     "read": false
+    }
+   ]
+  },
   {
    "title": "The New Yorker Magazine [Dec 14]",
    "delivered": "2026-12-14",
