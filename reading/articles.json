@@ -1,6 +1,54 @@
 {
- "generated": "2026-12-15T06:02:14+02:00",
+ "generated": "2026-12-17T06:04:45+02:00",
  "issues": [
+  {
+   "title": "Daily Digest [Dec 17]",
+   "delivered": "2026-12-17",
+   "articles": [
+    {
+     "title": "Jenny Turner: John Berger: From Life by Tom Overton",
+     "source": "London Review of Books",
+     "url": "https://www.lrb.co.uk/the-paper/v48/n23/jenny-turner/eyeball-to-eyeball",
+     "read": false
+    },
+    {
+     "title": "Colin Burrow: Super Beast: The Mysterious Life of Saki by Oliver Soden",
+     "source": "London Review of Books",
+     "url": "https://www.lrb.co.uk/the-paper/v48/n23/colin-burrow/we-are-the-bubbles",
+     "read": false
+    },
+    {
+     "title": "Toril Moi: How Close Reading Made Us: The Transnational Legacies of New Criticism by Yael Segalovitz",
+     "source": "London Review of Books",
+     "url": "https://www.lrb.co.uk/the-paper/v48/n23/toril-moi/reading-lessons",
+     "read": false
+    },
+    {
+     "title": "What the Archive Reveals about The Lover",
+     "source": "Literary Hub",
+     "url": "https://lithub.com/what-the-archive-reveals-about-the-lover/",
+     "read": false
+    },
+    {
+     "title": "What It’s Like to Find the True South Pole",
+     "source": "Literary Hub",
+     "url": "https://lithub.com/what-its-like-to-find-the-true-south-pole/",
+     "read": false
+    },
+    {
+     "title": "Word-Work",
+     "source": "n+1",
+     "url": "https://www.nplusonemag.com/issue-55/reviews/word-work/",
+     "read": false
+    },
+    {
+     "title": "For W.G. Sebald, there is no human horizon of redemption; misfortune is inherent to humanity",
+     "source": "Arts & Letters Daily",
+     "url": "https://thelampmagazine.com/issues/issue-38/only-a-god-can-save-us",
+     "read": false
+    }
+   ]
+  },
   {
    "title": "Daily Digest [Dec 15]",
    "delivered": "2026-12-15",
