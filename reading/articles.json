@@ -1,6 +1,54 @@
 {
- "generated": "2026-12-17T06:04:45+02:00",
+ "generated": "2026-12-19T06:02:00+02:00",
  "issues": [
+  {
+   "title": "Daily Digest [Dec 19]",
+   "delivered": "2026-12-19",
+   "articles": [
+    {
+     "title": "The Great Crack After disaster, a utopian experiment in Italy",
+     "source": "Harper’s Magazine",
+     "url": "https://harpers.org/archive/2027/01/the-great-crack-jordan-kisner-utopian-experiments-italy",
+     "read": false
+    },
+    {
+     "title": "No Mercy The temple that forced labor built",
+     "source": "Harper’s Magazine",
+     "url": "https://harpers.org/archive/2027/01/no-mercy-ratik-asokan-temple-forced-labor",
+     "read": false
+    },
+    {
+     "title": "Clare Bucknell: City of the Gallows: Art and Execution in 18th-Century London by Meredith Gamer",
+     "source": "London Review of Books",
+     "url": "https://www.lrb.co.uk/the-paper/v48/n23/clare-bucknell/tragical-exhibition",
+     "read": false
+    },
+    {
+     "title": "Robert Louis Stevenson: A Life Supremely Lived",
+     "source": "3 Quarks Daily",
+     "url": "https://drb.ie/article/a-life-supremely-lived/",
+     "read": false
+    },
+    {
+     "title": "Edgar Allan Poe was stunted, egomaniacal, and prone to doggerel. Yet he haunts nearly every corner of modern literature",
+     "source": "Arts & Letters Daily",
+     "url": "https://www.bookforum.com/print/3302/grim-reader-63124",
+     "read": false
+    },
+    {
+     "title": "My mother, the Foucauldian. Leigh Claire La Berge on a relationship shaped by of the bald, café-sitting Parisian gay philosopher",
+     "source": "Arts & Letters Daily",
+     "url": "https://www.nplusonemag.com/issue-54/essays/michel-and-mom/",
+     "read": false
+    },
+    {
+     "title": "The Exuberant Late Style of Sanlé Sory",
+     "source": "Aperture",
+     "url": "https://aperture.org/editorial/the-exuberant-late-style-of-sanle-sory/",
+     "read": false
+    }
+   ]
+  },
   {
    "title": "Daily Digest [Dec 17]",
    "delivered": "2026-12-17",
