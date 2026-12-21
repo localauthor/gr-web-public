@@ -1,31 +1,7 @@
 {
- "generated": "2026-12-13",
- "from": "2026-12-14",
+ "generated": "2026-12-21",
+ "from": "2026-12-22",
  "notes": [
-  {
-   "start": "2026-12-14",
-   "end": "2026-12-20",
-   "text": "No guided nature walks were found this week; the Neris Regional Park pages list nothing upcoming. Self-guided idea: the Dūkšta trail (about 5 km) in Neris Regional Park, with good footwear.",
-   "url": "https://neriesparkas.lt/kategorija/zygiai/"
-  },
-  {
-   "start": "2026-12-14",
-   "end": "2026-12-20",
-   "text": "No dated English-language literary events were found this week. The CAC Book Club (in English) is listed up to 5 January, without session dates.",
-   "url": "https://cac.lt/en/event/cac-book-club-imagined-relations/"
-  },
-  {
-   "start": "2026-12-14",
-   "end": "2026-12-20",
-   "text": "No Rytas Vilnius home game in the league this week; the next is 27 December v Lietkabelis. European fixtures could not be checked.",
-   "url": "https://rytasvilnius.lt/"
-  },
-  {
-   "start": "2026-12-14",
-   "end": "2026-12-20",
-   "text": "The Elektrėnai culture centre's site and the Rumšiškės museum's site could not be read this week, so their listings may be incomplete or out of date. Check before you go.",
-   "url": "https://kcelektrenai.lt/renginiai/"
-  },
   {
    "start": "2026-12-21",
    "end": "2026-12-27",
@@ -35,8 +11,32 @@
   {
    "start": "2027-01-11",
    "end": "2027-01-17",
-   "text": "13 January is the Day of the Defenders of Freedom. No 2027 programme was found yet; the Vilnius Light Festival follows on 22–24 January.",
+   "text": "13 January is the Day of the Defenders of Freedom. The memorial run is on 9 January; no city programme for the 13th was confirmed yet. The Vilnius Light Festival follows on 22–24 January.",
    "url": "https://lightfestival.lt/en/"
+  },
+  {
+   "start": "2026-12-22",
+   "end": "2026-12-27",
+   "text": "No guided nature walks were found this week; the Neris Regional Park pages list nothing upcoming. Self-guided idea: the Dūkšta trail (about 5 km), with good footwear.",
+   "url": "https://neriesparkas.lt/kategorija/zygiai/"
+  },
+  {
+   "start": "2026-12-22",
+   "end": "2026-12-27",
+   "text": "No literary events, in English or Lithuanian, were found this week. The CAC Book Club (in English) next meets on 5 January.",
+   "url": "https://cac.lt/renginys/smc-knygu-klubas-isivaizduoti-rysiai/"
+  },
+  {
+   "start": "2026-12-22",
+   "end": "2026-12-27",
+   "text": "The Elektrėnai culture centre's site could not be read this week, so near-home listings may be incomplete. Check before you go.",
+   "url": "https://kcelektrenai.lt/renginiai/"
+  },
+  {
+   "start": "2026-12-28",
+   "end": "2027-01-03",
+   "text": "Trakai listings after 27 December could not be read; see the visitor centre site.",
+   "url": "https://www.trakai-visit.lt/renginiai/"
   }
  ],
  "events": [
@@ -105,7 +105,7 @@
    "area": "vilnius",
    "category": "family",
    "price": "€14.40, under-3s free, family tickets",
-   "desc": "A 2 km evening walk past over 200 film-themed light installations.",
+   "desc": "A 2 km evening walk past over 200 film-themed light installations. The botanical garden says it is closed 24–26 Dec, 31 Dec and 1 Jan, so check before going on those days.",
    "url": "https://kaveikti.lt/renginys/lumina-parkas-kino-magija"
   },
   {
@@ -156,17 +156,16 @@
    "price": "Free"
   },
   {
-   "title": "Magic of Lithuanian Christmas (in English)",
-   "start": "2026-12-04",
+   "title": "Slowest Christmas Marathon",
+   "start": "2026-12-12",
+   "end": "2027-01-03",
+   "venue": "Various places",
    "town": "Vilnius",
    "area": "vilnius",
-   "category": "family",
-   "desc": "One-hour session on Kūčios traditions with tastings (dates include 19 and 20 Dec).",
-   "url": "https://www.vilnius-events.lt/en/event/magic-of-lithuanian-christmas-free-educational-experiences/",
-   "end": "2026-12-20",
-   "time": "16:00 on listed dates",
-   "venue": "Tourist Information Centre, Pilies g. 7",
-   "price": "Free, book ahead"
+   "category": "sports",
+   "price": "Free",
+   "desc": "A self-paced festive running and walking challenge around the city.",
+   "url": "https://www.vilnius-events.lt/en/event/slowest-christmas-marathon/"
   },
   {
    "title": "Paroda „Paslaptingas miškas“ (exhibition 'Mysterious Forest')",
@@ -180,411 +179,16 @@
    "venue": "Vievis Culture Centre"
   },
   {
-   "title": "The Three Little Pigs Welcome Christmas (children's theatre)",
-   "start": "2026-12-14",
-   "town": "Vilnius",
-   "area": "vilnius",
-   "category": "family",
-   "desc": "About 50 minutes, ages 3+; in Lithuanian.",
-   "url": "https://www.vilnius-events.lt/en/event/lt-trys-par-eliai-pasitinka-kal-das-su-seneliu/",
-   "end": "2026-12-15",
-   "time": "10:00 and 12:00 Mon, 12:00 Tue",
-   "venue": "Raganiukės Theatre, S. Stanevičiaus g. 24",
-   "price": "€16.60–23.60"
-  },
-  {
-   "title": "Advento vakaronė: šiaudinių žaisliukų dirbtuvės (straw ornament workshop)",
-   "start": "2026-12-14",
-   "town": "Rykantai",
-   "area": "region",
-   "category": "family",
-   "desc": "Make traditional straw Christmas ornaments with an ethnomusicologist.",
-   "url": "https://www.trakai-visit.lt/renginys/advento-vakarone-siaudiniu-kalediniu-zaisliuku-dirbtuves/",
-   "time": "17:30",
-   "venue": "Rykantai multifunctional centre",
-   "price": "Free",
-   "pick": true
-  },
-  {
-   "title": "Bjurkis: animated film (Trakai)",
-   "start": "2026-12-15",
-   "town": "Trakai",
-   "area": "region",
-   "category": "family",
-   "desc": "Animated family film.",
-   "url": "https://www.trakai-visit.lt/renginys/animacinis-filmas-bjurkis/",
-   "venue": "Trakai Culture and Art Centre",
-   "price": "€6"
-  },
-  {
-   "title": "Kalėdinių meduolių dekoravimo vakaronė (gingerbread decorating)",
-   "start": "2026-12-15",
-   "town": "Bijūnai",
-   "area": "region",
-   "category": "family",
-   "desc": "Gingerbread decorating evening for children; time on the event page.",
-   "url": "https://www.trakai-visit.lt/renginys/kalediniu-meduoliu-dekoravimo-vakarone/",
-   "venue": "Bijūnai multifunctional centre",
-   "price": "Free"
-  },
-  {
-   "title": "Muzika mažoms ausytėms (Music for Little Ears)",
-   "start": "2026-12-15",
-   "town": "Vilnius",
-   "area": "vilnius",
-   "category": "family",
-   "desc": "Music session for toddlers.",
-   "url": "https://www.kaveikti.lt/renginys/muzika-mazoms-ausytems",
-   "time": "10:00",
-   "venue": "Lithuanian National Opera and Ballet Theatre"
-  },
-  {
-   "title": "1871 žingsnis link… (short guided pre-holiday walk)",
-   "start": "2026-12-15",
-   "town": "Kaišiadorys",
-   "area": "region",
-   "category": "family",
-   "desc": "A short guided walk round town from the railway station; places limited, register first.",
-   "url": "https://kaisiadorysinfo.lt/renginiai/1871-zingsnis-link/",
-   "time": "18:00",
-   "venue": "Starts at Kaišiadorys railway station",
-   "pick": true
-  },
-  {
-   "title": "Kalėdinė vaikų šventė Rykantuose (children's Christmas party)",
-   "start": "2026-12-16",
-   "town": "Rykantai",
-   "area": "region",
-   "category": "family",
-   "desc": "Christmas party for children.",
-   "url": "https://www.trakai-visit.lt/renginys/kaledine-vaiku-svente-rykantuose/",
-   "time": "16:00",
-   "venue": "Rykantai multifunctional centre",
-   "price": "Free"
-  },
-  {
-   "title": "Kalėdų nelaukiant (Christmas film)",
-   "start": "2026-12-16",
-   "time": "18:00",
-   "venue": "Elektrėnų kultūros centras",
-   "town": "Elektrėnai",
-   "area": "near",
-   "category": "family",
-   "desc": "Film screening at the culture centre; details on the event page.",
-   "url": "https://kcelektrenai.lt/renginiai/"
-  },
-  {
-   "title": "Kūrybinės dirbtuvės „Kalėdos švelnios kaip pastelė“ (pastel Christmas workshop)",
-   "start": "2026-12-16",
-   "town": "Vievis",
-   "area": "near",
-   "category": "family",
-   "desc": "Creative workshop listed for Vievis; confirm with the culture centre.",
-   "url": "https://www.vieviokc.lt/renginiai/",
-   "time": "18:00",
-   "venue": "Vievis Culture Centre"
-  },
-  {
-   "title": "C. Gabalis ir Pelenai: original and Bryan Adams hits",
-   "start": "2026-12-16",
-   "town": "Kaišiadorys",
-   "area": "region",
-   "category": "music",
-   "desc": "Rock concert at the district culture centre.",
-   "url": "https://www.bilietai.lt/renginiai/LFXOD66UMH/c-gabalis-ir-pelenai-geriausi-autoriniai-ir-bryan-adams-hitai-kaisiadorys",
-   "time": "18:00",
-   "venue": "Kaišiadorys Culture Centre"
-  },
-  {
-   "title": "Edgaras Montvidas and the LVSO: The Christmas Star",
-   "start": "2026-12-16",
+   "title": "Cello Club: Dracula",
+   "start": "2026-12-22",
    "time": "19:00",
-   "venue": "LVSO concert hall",
+   "venue": "St Catherine's Church",
    "town": "Vilnius",
    "area": "vilnius",
    "category": "music",
-   "price": "€50–90",
-   "desc": "Christmas programme with the tenor and the state symphony orchestra, about two hours.",
-   "url": "https://www.lvso.lt/en/events/edgaras-montvidas-and-the-lvso-the-christmas-star"
-  },
-  {
-   "title": "Lina Lapelytė: Candy Shop – The Circus (performance)",
-   "start": "2026-12-16",
-   "town": "Vilnius",
-   "area": "vilnius",
-   "category": "music",
-   "desc": "Performance by the artist in CAC's Great Hall.",
-   "url": "https://cac.lt/en/event/lina-lapelyte-candy-shop-the-circus/",
-   "time": "19:00",
-   "venue": "Contemporary Art Centre"
-  },
-  {
-   "title": "Christmas Design Square",
-   "start": "2026-12-16",
-   "town": "Vilnius",
-   "area": "vilnius",
-   "category": "markets",
-   "desc": "Christmas design market on Kudirka Square.",
-   "url": "https://www.vilnius-events.lt/en/event/christmas-in-vilnius-2/",
-   "end": "2026-12-20",
-   "venue": "Vincas Kudirka Square",
-   "price": "Free",
-   "time": "Mon–Sat 11:00–19:00, Sun 11:00–16:00"
-  },
-  {
-   "title": "Vox organi Cathedralis: Eglė Rudokaitė (Advent and Christmas organ music)",
-   "start": "2026-12-17",
-   "town": "Vilnius",
-   "area": "vilnius",
-   "category": "music",
-   "desc": "Organ concert in the cathedral's Advent and Christmas series.",
-   "url": "https://katedra.lt/index.php?id=10&ncid=1&nid=1067",
-   "time": "12:00",
-   "venue": "Vilnius Cathedral",
-   "price": "Free (donations welcome)"
-  },
-  {
-   "title": "Laiko melodija (Melody of Time)",
-   "start": "2026-12-17",
-   "town": "Kaišiadorys",
-   "area": "region",
-   "category": "music",
-   "desc": "A music afternoon at the district library; details on the event page.",
-   "url": "https://kaisiadorysinfo.lt/renginiai/laiko-melodija/",
-   "time": "16:00",
-   "venue": "Jonas Aistis Public Library"
-  },
-  {
-   "title": "Kritinis artumas: Lina Lapelytė (artist talk)",
-   "start": "2026-12-17",
-   "town": "Vilnius",
-   "area": "vilnius",
-   "category": "art",
-   "desc": "The artist speaks in the CAC reading room, in Lithuanian.",
-   "url": "https://cac.lt/en/event/critical-proximity-lina-lapelyte/",
-   "time": "18:00",
-   "venue": "CAC Reading Room"
-  },
-  {
-   "title": "Candlelight: Christmas classics",
-   "start": "2026-12-18",
-   "venue": "Vilnius Town Hall",
-   "town": "Vilnius",
-   "area": "vilnius",
-   "category": "music",
-   "desc": "Candlelit classical Christmas concert (also 19 Dec); check ticket listing for times.",
-   "url": "https://concerts50.com/show/candlelight-christmas-classics-in-vilnius-tickets-dec-18-2026"
-  },
-  {
-   "title": "Kalėdinė šventė Kazokiškėse: Įžiebkime Kalėdas, play „Vienaragis“",
-   "start": "2026-12-18",
-   "town": "Kazokiškės",
-   "area": "near",
-   "category": "family",
-   "desc": "Christmas lighting in Kazokiškės with the play Vienaragis; time and venue on the municipal calendar.",
-   "url": "https://www.elektrenai.lt/go.php/lit/Kalendorius?eventid=2906",
-   "pick": true
-  },
-  {
-   "title": "Kalėdų Senelio atvykimas Pastrėvyje (Santa arrives in Pastrėvys)",
-   "start": "2026-12-18",
-   "town": "Pastrėvys",
-   "area": "near",
-   "category": "family",
-   "desc": "Santa Claus visits the village; details on the municipal calendar.",
-   "url": "https://www.elektrenai.lt/go.php/lit/Kalendorius?eventid=2878"
-  },
-  {
-   "title": "Muzikinis spektaklis vaikams (children's musical)",
-   "start": "2026-12-18",
-   "town": "Elektrėnai municipality",
-   "area": "near",
-   "category": "family",
-   "desc": "Children's musical performance; details on the municipal calendar.",
-   "url": "https://www.elektrenai.lt/go.php/lit/Kalendorius?eventid=2910"
-  },
-  {
-   "title": "MO Kalėdos: JJAZZ for All",
-   "start": "2026-12-18",
-   "town": "Vilnius",
-   "area": "vilnius",
-   "category": "music",
-   "desc": "Open-format jazz afternoon at the museum.",
-   "url": "https://mo.lt/ivykiai/jjazz-for-all/",
-   "time": "14:00–20:00",
-   "venue": "MO Museum"
-  },
-  {
-   "title": "Šventinis koncertas „Ant kalėdinės eglutės“ (concert 'On the Christmas Tree')",
-   "start": "2026-12-18",
-   "town": "Kaišiadorys",
-   "area": "region",
-   "category": "music",
-   "desc": "Children's pop choir, dancers and orchestra in a festive concert.",
-   "url": "https://www.kaisiadoriukc.lt/renginiai/4/sventinis-koncertas-ant-kaledines-eglutes/event-576",
-   "time": "18:00",
-   "venue": "Kaišiadorys Culture Centre"
-  },
-  {
-   "title": "Kalėdinė šventė Beižionyse (Christmas celebration)",
-   "start": "2026-12-19",
-   "town": "Beižionys",
-   "area": "near",
-   "category": "family",
-   "desc": "Village Christmas celebration; details on the municipal calendar.",
-   "url": "https://www.elektrenai.lt/go.php/lit/Kalendorius?eventid=2872"
-  },
-  {
-   "title": "Susitikimas su Kalėdų Seneliu Semeliškėse (Meeting Santa in Semeliškės)",
-   "start": "2026-12-19",
-   "town": "Semeliškės",
-   "area": "near",
-   "category": "family",
-   "desc": "Meet Santa Claus; details on the municipal calendar.",
-   "url": "https://www.elektrenai.lt/go.php/lit/Kalendorius?eventid=2892"
-  },
-  {
-   "title": "Kalėdiniai šeštadieniai pusiasalio pilyje (Christmas Saturdays at Trakai castle)",
-   "start": "2026-12-19",
-   "town": "Trakai",
-   "area": "region",
-   "category": "family",
-   "desc": "Christmas Saturday run by Trakai History Museum; time on the event page.",
-   "url": "https://www.trakai-visit.lt/renginys/kalediniai-sestadieniai-traku-pusiasalio-pilyje-3/",
-   "venue": "Kęstučio g. 4",
-   "price": "Free"
-  },
-  {
-   "title": "TILIDŪDA: theatrical concert for children",
-   "start": "2026-12-19",
-   "town": "Vilnius",
-   "area": "vilnius",
-   "category": "family",
-   "desc": "Christmas-season children's concert with the state orchestra.",
-   "url": "https://lvso.lt/en/events/tiliduda-teatralizuotas-koncertas-vaikams-1",
-   "time": "11:00",
-   "venue": "LVSO concert hall",
-   "price": "€19–35"
-  },
-  {
-   "title": "Cherry Xmas Market",
-   "start": "2026-12-19",
-   "town": "Vilnius",
-   "area": "vilnius",
-   "category": "markets",
-   "desc": "Christmas pop-up fair with 50+ independent Lithuanian makers.",
-   "url": "https://www.vilnius-events.lt/en/event/cherry-xmas-market-christmas-pop-up-market/",
-   "time": "11:00–19:00",
-   "venue": "MO Museum, Pylimo g. 17",
-   "price": "Free",
-   "pick": true
-  },
-  {
-   "title": "A Christmas Tale: The Snowman (Gintaras Januševičius)",
-   "start": "2026-12-19",
-   "town": "Vilnius",
-   "area": "vilnius",
-   "category": "family",
-   "desc": "Pianist and narrator tell The Snowman.",
-   "url": "https://www.vilnius-events.lt/en/event/a-christmas-tale-the-snowman-gintaras-janu-evi-ius-pianist-and-narrator/",
-   "time": "12:00",
-   "venue": "Organum concert hall",
-   "price": "from €20"
-  },
-  {
-   "title": "Sniego karalienė (The Snow Queen, shadow theatre)",
-   "start": "2026-12-19",
-   "town": "Vilnius",
-   "area": "vilnius",
-   "category": "family",
-   "desc": "Shadow-theatre tale for children at Lėlė.",
-   "url": "https://www.vilnius-events.lt/en/event/lt-sniego-karalien-e-li-pasaka-vaikams/",
-   "time": "12:00",
-   "venue": "Lėlė puppet theatre, Arklių g. 5",
-   "price": "from €10"
-  },
-  {
-   "title": "Eleny Piano Studio Christmas Recital",
-   "start": "2026-12-19",
-   "town": "Vilnius",
-   "area": "vilnius",
-   "category": "music",
-   "desc": "A children's piano concert.",
-   "url": "https://www.vilnius-events.lt/en/event/eleny-piano-studio-christmas-recital-a-children-s-piano-concert/",
-   "time": "14:00",
-   "venue": "Gedimino pr. 42",
-   "price": "Free"
-  },
-  {
-   "title": "Atbėga Elnias Devyniaragis (Advent and Christmas evening in Kernavė)",
-   "start": "2026-12-19",
-   "town": "Kernavė",
-   "area": "region",
-   "category": "family",
-   "desc": "Elk encounter, workshop, choir, nativity, tree lighting and an 18:00 accordion and string-quartet concert.",
-   "url": "https://www.kernave.lt/renginiai/advento-kaledu-sventinis-vakaras-senojoje-sostineje-kernaveje-atbega-elnias-devyniaragis1/",
-   "time": "14:00–19:30",
-   "venue": "Around Kernavė and Rudeikiškės",
-   "price": "Free",
-   "pick": true
-  },
-  {
-   "title": "Muzikinė pasaka su Kalėdų Seneliu ir Nykštuku (musical tale with Santa)",
-   "start": "2026-12-19",
-   "town": "Trakai",
-   "area": "region",
-   "category": "family",
-   "desc": "16:00 session for ages 2–6, 18:00 for ages 6–12.",
-   "url": "https://www.trakai-visit.lt/renginys/muzikine-pasaka-su-kaledu-seneliu-ir-nykstuku-2/",
-   "time": "16:00 and 18:00",
-   "venue": "Senojo namo knygynas, Vytauto g. 10",
-   "price": "€18 per child"
-  },
-  {
-   "title": "Šeimų sekmadienis (MO family Sunday)",
-   "start": "2026-12-20",
-   "town": "Vilnius",
-   "area": "vilnius",
-   "category": "family",
-   "desc": "Family day at the museum; ticketed.",
-   "url": "https://mo.lt/ivykiai/seimu-sekmadienis-2026-ziema-3/",
-   "time": "11:00–15:00",
-   "venue": "MO Museum"
-  },
-  {
-   "title": "Christmas with Ąžuoliukas (boys' choir)",
-   "start": "2026-12-20",
-   "time": "12:00",
-   "venue": "Lithuanian National Philharmonic",
-   "town": "Vilnius",
-   "area": "vilnius",
-   "category": "music",
-   "desc": "About one hour of Christmas music by the choir.",
-   "url": "https://filharmonija.lt/en/events/concerts/190/christmas-with-azuoliukas/event-682",
-   "pick": true
-  },
-  {
-   "title": "Kai skamba žiema (When Winter Sounds): concert",
-   "start": "2026-12-20",
-   "town": "Trakai",
-   "area": "region",
-   "category": "music",
-   "desc": "Winter concert at the manor, about 90 minutes.",
-   "url": "https://www.bilietai.lt/renginiai/SWETT6ESAO/kai-skamba-ziema-sustoti-paklausyti-pajusti",
-   "time": "14:00",
-   "venue": "Užutrakis Manor palace"
-  },
-  {
-   "title": "Kalėdinis muzikos vakaras Lentvario dvare (Christmas music evening)",
-   "start": "2026-12-20",
-   "town": "Lentvaris",
-   "area": "region",
-   "category": "music",
-   "desc": "A full evening programme at the manor, 40 places.",
-   "url": "https://lentvariodvaras.lt/renginiai/kaledinis-vakaras/",
-   "time": "17:00",
-   "venue": "Lentvaris Manor",
-   "price": "€86.24"
+   "price": "from €35",
+   "desc": "Concert by the Cello Club ensemble.",
+   "url": "https://www.vilnius-events.lt/en/event/cello-ensemble-cello-club-dracula/"
   },
   {
    "title": "Kino filmas „Kalėdų Senelio dirbtuvės“ (film 'Santa's Workshop')",
@@ -596,13 +200,62 @@
    "url": "https://www.elektrenai.lt/go.php/lit/Kalendorius?eventid=2935"
   },
   {
+   "title": "Alina Orlova in concert",
+   "start": "2026-12-23",
+   "time": "19:00",
+   "venue": "St Catherine's Church",
+   "town": "Vilnius",
+   "area": "vilnius",
+   "category": "music",
+   "price": "from €35",
+   "desc": "Christmas-week concert by the singer-songwriter.",
+   "url": "https://www.vilnius-events.lt/en/event/lt-alina-orlova-9/"
+  },
+  {
+   "title": "Gyvenimo spalvos | Adventas (Colours of Life: Advent)",
+   "start": "2026-12-23",
+   "time": "19:00",
+   "venue": "Naujosios Operos studija",
+   "town": "Vilnius",
+   "area": "vilnius",
+   "category": "music",
+   "price": "from €26.20",
+   "desc": "Advent concert.",
+   "url": "https://www.vilnius-events.lt/en/event/lt-gyvenimo-spalvos-adventas/"
+  },
+  {
+   "title": "Star of Bethlehem: Music at Six (Christmas concert)",
+   "start": "2026-12-25",
+   "time": "18:00",
+   "venue": "St Casimir's Church",
+   "town": "Vilnius",
+   "area": "vilnius",
+   "category": "music",
+   "price": "Free",
+   "desc": "Free Christmas Day concert.",
+   "url": "https://www.vilnius-events.lt/en/event/star-of-bethlehem-music-at-six-in-the-evening/"
+  },
+  {
    "title": "Kalėdinė vakaronė Beižionyse (Christmas evening)",
    "start": "2026-12-26",
    "town": "Beižionys",
    "area": "near",
    "category": "music",
    "desc": "Christmas evening in Beižionys; details on the municipal calendar.",
-   "url": "https://www.elektrenai.lt/go.php/lit/Kalendorius?eventid=2896"
+   "url": "https://www.elektrenai.lt/go.php/lit/Kalendorius?eventid=2896",
+   "pick": true
+  },
+  {
+   "title": "Kalėdinis žvėrių karnavalas (Christmas Animal Carnival)",
+   "start": "2026-12-26",
+   "time": "12:00",
+   "venue": "Dūmų fabrikas",
+   "town": "Vilnius",
+   "area": "vilnius",
+   "category": "family",
+   "price": "from €20",
+   "desc": "Family Christmas concert, also at 14:00.",
+   "url": "https://www.vilnius-events.lt/en/event/lt-kal-dinis-v-ri-karnavalas-12-00-val/"
   },
   {
    "title": "Vox organi Cathedralis: Tomas Bakučionis, Diana Encienė, Jurgita Kazakevičiūtė (Advent and Christmas organ music)",
@@ -614,7 +267,20 @@
    "url": "https://katedra.lt/index.php?id=10&ncid=1&nid=1067",
    "time": "16:00",
    "venue": "Vilnius Cathedral",
-   "price": "Free (donations welcome)"
+   "price": "Free (donations welcome)",
+   "pick": true
+  },
+  {
+   "title": "Deo gracias: Jauna muzika choir",
+   "start": "2026-12-26",
+   "time": "16:00",
+   "venue": "St Catherine's Church",
+   "town": "Vilnius",
+   "area": "vilnius",
+   "category": "music",
+   "price": "from €19.70",
+   "desc": "Christmas choral concert.",
+   "url": "https://www.vilnius-events.lt/en/event/deo-gracias-christmas-concert-by-jauna-muzika-choir/"
   },
   {
    "title": "VU Chamber Orchestra: The Four Seasons (Max Richter recomposition)",
@@ -640,14 +306,15 @@
    "url": "https://filharmonija.lt/en/concerts/438/christmas-with-the-lithuanian-chamber-orchestra-and-sergej-krylov/event-645"
   },
   {
-   "title": "Free entry to Trakai History Museum (December)",
+   "title": "Free museums on the last Sunday of the month",
    "start": "2026-12-27",
-   "town": "Trakai",
-   "area": "region",
+   "venue": "Various museums",
+   "town": "Vilnius",
+   "area": "vilnius",
    "category": "family",
-   "desc": "Free museum day.",
-   "url": "https://www.trakai-visit.lt/renginys/nemokamas-traku-istorijos-muziejaus-lankymas/",
-   "price": "Free"
+   "price": "Free",
+   "desc": "Free admission at participating museums.",
+   "url": "https://www.vilnius-events.lt/en/event/free-museums-on-the-last-sunday-of-the-month/"
   },
   {
    "title": "Trakų kalėdinis bėgimas 2026 (Trakai Christmas Run)",
@@ -657,7 +324,81 @@
    "category": "sports",
    "desc": "Public Christmas run in Trakai; details on the Facebook event.",
    "url": "https://www.facebook.com/events/1775599770346539",
+   "pick": true,
+   "time": "09:00",
+   "venue": "Užtrakio g. 17"
+  },
+  {
+   "title": "Free entry to Trakai History Museum (December)",
+   "start": "2026-12-27",
+   "town": "Trakai",
+   "area": "region",
+   "category": "family",
+   "desc": "Last-Sunday free admission to the Trakai History Museum sites.",
+   "url": "https://www.trakai-visit.lt/renginiai/nemokamas-traku-istorijos-muziejaus-lankymas-2026-12-27",
+   "price": "Free",
+   "time": "10:00",
+   "venue": "Trakai Island Castle and the Karaim museum"
+  },
+  {
+   "title": "Susitikime šeimadienyje Kernavėje (Family Sunday in Kernavė)",
+   "start": "2026-12-27",
+   "time": "11:00–16:00",
+   "venue": "Kernavė museum",
+   "town": "Kernavė",
+   "area": "region",
+   "category": "family",
+   "price": "Free",
+   "desc": "Mask and confetti workshops, a museum tour and a film; register in advance.",
+   "url": "https://www.kernave.lt/renginiai/seimadienis-kernaveje-2612n/",
    "pick": true
+  },
+  {
+   "title": "Jascha Heifetz: The Boy from Vilnius (family concert)",
+   "start": "2026-12-27",
+   "time": "12:00",
+   "venue": "Vilnius Town Hall",
+   "town": "Vilnius",
+   "area": "vilnius",
+   "category": "family",
+   "price": "from €16",
+   "desc": "A concert for the whole family about the Vilnius-born violinist.",
+   "url": "https://www.vilnius-events.lt/en/event/a-concert-for-the-whole-family-jascha-heifetz-the-boy-from-vilnius/"
+  },
+  {
+   "title": "Sniego karalienė (The Snow Queen, shadow play)",
+   "start": "2026-12-27",
+   "time": "12:00",
+   "venue": "Lėlė puppet theatre, Arklių g. 5",
+   "town": "Vilnius",
+   "area": "vilnius",
+   "category": "family",
+   "desc": "Shadow theatre for ages 3+.",
+   "url": "https://www.teatraslele.lt/repertuaras/"
+  },
+  {
+   "title": "Padėkos koncertas Užutrakyje (thanksgiving concert)",
+   "start": "2026-12-27",
+   "time": "14:00",
+   "venue": "Užutrakis Manor, Užtrakio g. 17",
+   "town": "Trakai",
+   "area": "region",
+   "category": "music",
+   "price": "Free",
+   "desc": "Free year-end concert of light and gratitude at Užutrakis.",
+   "url": "https://www.trakai-visit.lt/renginiai/",
+   "pick": true
+  },
+  {
+   "title": "Miuziklas „Circle of light“ (children's musical)",
+   "start": "2026-12-27",
+   "time": "16:00",
+   "venue": "Vytauto g. 69",
+   "town": "Trakai",
+   "area": "region",
+   "category": "family",
+   "desc": "A musical listed for children.",
+   "url": "https://www.trakai-visit.lt/renginiai/miuziklas-circle-of-light"
   },
   {
    "title": "Rytas Vilnius v Lietkabelis (LKL)",
@@ -683,6 +424,17 @@
    "url": "https://lvso.lt/en/events/rock-ballads-20"
   },
   {
+   "title": "Koncertas „Finalinė nata“ (Final Note concert)",
+   "start": "2026-12-28",
+   "time": "18:00",
+   "venue": "Žasliai Culture Centre",
+   "town": "Žasliai",
+   "area": "region",
+   "category": "music",
+   "desc": "Village band Žasla, the Dumsis folk dancers and the Paparčiai choir.",
+   "url": "https://kaisiadorysinfo.lt/renginiai/koncertas-finaline-nata/"
+  },
+  {
    "title": "Kultūros premijų ceremonija ir šventinis koncertas (culture awards concert)",
    "start": "2026-12-29",
    "town": "Kaišiadorys",
@@ -703,6 +455,17 @@
    "url": "https://filharmonija.lt/en/concerts/438/two-weills-between-berlin-modernism-and-broadway.-lswo-nora-petrocenko-dzeraldas-bidva-karolis-variakojis/event-696",
    "time": "19:00",
    "venue": "Lithuanian National Philharmonic"
+  },
+  {
+   "title": "Muzika mažoms nosytėms (concert for ages 0–3)",
+   "start": "2026-12-30",
+   "time": "10:00",
+   "venue": "Opera and Ballet Theatre",
+   "town": "Vilnius",
+   "area": "vilnius",
+   "category": "family",
+   "desc": "A short concert for babies and toddlers, also at 12:00.",
+   "url": "https://www.kaveikti.lt/renginys/muzika-mazoms-nosytems"
   },
   {
    "title": "Paskutinė ekskursija: Feliksas Jakubauskas, Audimo laimė (last curator tour)",
@@ -726,6 +489,17 @@
    "venue": "Cathedral Square",
    "price": "Free",
    "pick": true
+  },
+  {
+   "title": "Vivaldi and Max Richter: The Seasons (New Year's Eve concert)",
+   "start": "2026-12-31",
+   "time": "17:30",
+   "venue": "Adomas Mickevičius Library",
+   "town": "Vilnius",
+   "area": "vilnius",
+   "category": "music",
+   "desc": "Rasa Vosyliūtė and Darius Mažintas play at the county library.",
+   "url": "https://www.kaveikti.lt/renginys/naujametinis-koncertas-antonio-vivaldi-max-richter-metu-laikai-rasa-vosyliute-ir-pianistas-darius-mazintas"
   },
   {
    "title": "Farewell Symphony (New Year's Eve concert)",
@@ -753,16 +527,74 @@
    "pick": true
   },
   {
+   "title": "Kakė Makė ir didžiausias lobis (family show)",
+   "start": "2027-01-02",
+   "time": "11:30",
+   "venue": "Domino Theatre",
+   "town": "Vilnius",
+   "area": "vilnius",
+   "category": "family",
+   "desc": "A show for ages 2–10, about an hour.",
+   "url": "https://www.kaveikti.lt/renginys/premjera-kake-make-ir-didziausias-lobis"
+  },
+  {
+   "title": "Sniego karalienė (The Snow Queen, shadow play)",
+   "start": "2027-01-02",
+   "time": "12:00",
+   "venue": "Lėlė puppet theatre, Arklių g. 5",
+   "town": "Vilnius",
+   "area": "vilnius",
+   "category": "family",
+   "desc": "Shadow theatre for ages 3+.",
+   "url": "https://www.teatraslele.lt/repertuaras/"
+  },
+  {
+   "title": "ŠMC knygų klubas (CAC Book Club): Imagined Relations",
+   "start": "2027-01-05",
+   "time": "17:30",
+   "venue": "CAC reading room",
+   "town": "Vilnius",
+   "area": "vilnius",
+   "category": "art",
+   "lit": true,
+   "lang": "en",
+   "desc": "Reading and discussion of art-theory texts linked to the current exhibitions; registration needed.",
+   "url": "https://cac.lt/renginys/smc-knygu-klubas-isivaizduoti-rysiai/"
+  },
+  {
    "title": "Three Kings' procession (Trys Karaliai)",
    "start": "2027-01-06",
    "town": "Vilnius",
    "area": "vilnius",
    "category": "family",
-   "desc": "Epiphany procession from the Gates of Dawn to Cathedral Square.",
-   "url": "https://www.vilnius-events.lt/en/event/christmas-in-vilnius-2/",
+   "desc": "Epiphany procession with giant figures of the Kings from the Gates of Dawn to Cathedral Square, ending with a concert; no start time published yet.",
+   "url": "https://www.vilnius-events.lt/renginiai/trys-karaliai-4/",
    "venue": "Old Town",
    "price": "Free",
    "pick": true
+  },
+  {
+   "title": "Gyvybės ir mirties keliu (January 13 memorial run)",
+   "start": "2027-01-09",
+   "time": "12:00",
+   "venue": "Start at Antakalnis Cemetery",
+   "town": "Vilnius",
+   "area": "vilnius",
+   "category": "sports",
+   "desc": "Non-competitive run from Antakalnis Cemetery to the TV Tower; register online by 8 Jan 20:00.",
+   "url": "https://www.lbmaregistracija.lt/sausio13/nuostatai/",
+   "pick": true
+  },
+  {
+   "title": "Curator tour: Lina Lapelytė, Sambūriai",
+   "start": "2027-01-09",
+   "time": "15:00",
+   "venue": "CAC",
+   "town": "Vilnius",
+   "area": "vilnius",
+   "category": "art",
+   "desc": "One-hour tour in Lithuanian on the closing weekend; also 7 Jan 18:00 and 10 Jan 15:00.",
+   "url": "https://cac.lt/renginys/ekskursijos-po-paroda-samburiai-su-kuratoremis-3/"
   },
   {
    "title": "The Four Seasons with Musica Humana",
@@ -786,6 +618,61 @@
    "time": "12:00",
    "venue": "Lithuanian National Philharmonic",
    "pick": true
+  },
+  {
+   "title": "Broliai juodvarniai (The Raven Brothers)",
+   "start": "2027-01-10",
+   "time": "12:00 and 14:00",
+   "venue": "Lėlė puppet theatre, Arklių g. 5",
+   "town": "Vilnius",
+   "area": "vilnius",
+   "category": "family",
+   "desc": "Puppet and object show for ages 5+.",
+   "url": "https://www.teatraslele.lt/repertuaras/"
+  },
+  {
+   "title": "Rytas Vilnius v Neptūnas (Citadele KMT quarterfinal)",
+   "start": "2027-01-10",
+   "time": "15:00",
+   "venue": "Active Vilnius Arena",
+   "town": "Vilnius",
+   "area": "vilnius",
+   "category": "sports",
+   "desc": "Basketball cup home game.",
+   "url": "https://lkl.lt/rungtynes/11784"
+  },
+  {
+   "title": "Mergaitė su šautuvu (Girl with a Gun)",
+   "start": "2027-01-13",
+   "time": "18:30",
+   "venue": "Lėlė puppet theatre, Arklių g. 5",
+   "town": "Vilnius",
+   "area": "vilnius",
+   "category": "family",
+   "desc": "Puppet show for ages 7+ marking Freedom Defenders' Day.",
+   "url": "https://www.teatraslele.lt/repertuaras/"
+  },
+  {
+   "title": "Kakė Makė ir didžiausias lobis (family show)",
+   "start": "2027-01-16",
+   "time": "11:30",
+   "venue": "Domino Theatre",
+   "town": "Vilnius",
+   "area": "vilnius",
+   "category": "family",
+   "desc": "A show for ages 2–10, about an hour.",
+   "url": "https://www.kaveikti.lt/renginys/premjera-kake-make-ir-didziausias-lobis"
+  },
+  {
+   "title": "Coliukė (Thumbelina)",
+   "start": "2027-01-16",
+   "time": "14:00",
+   "venue": "Lėlė puppet theatre, Arklių g. 5",
+   "town": "Vilnius",
+   "area": "vilnius",
+   "category": "family",
+   "desc": "Puppet show for ages 3+.",
+   "url": "https://www.teatraslele.lt/repertuaras/"
   },
   {
    "title": "Ukraine and Lithuania: 35 Years Together",
@@ -821,6 +708,53 @@
    "time": "16:00",
    "venue": "Philharmonic Chamber Hall",
    "price": "from €16"
+  },
+  {
+   "title": "Vilnius Light Festival",
+   "start": "2027-01-22",
+   "end": "2027-01-24",
+   "time": "17:00–22:00",
+   "venue": "Old Town",
+   "town": "Vilnius",
+   "area": "vilnius",
+   "category": "art",
+   "price": "Free",
+   "desc": "Light installations in Old Town courtyards, streets and squares.",
+   "url": "https://lightfestival.lt/en/",
+   "pick": true
+  },
+  {
+   "title": "Grybų karas (War of the Mushrooms)",
+   "start": "2027-01-23",
+   "time": "12:00",
+   "venue": "Lėlė puppet theatre, Arklių g. 5",
+   "town": "Vilnius",
+   "area": "vilnius",
+   "category": "family",
+   "desc": "Musical puppet show for ages 3+.",
+   "url": "https://www.teatraslele.lt/repertuaras/"
+  },
+  {
+   "title": "MO family Sunday: animation workshop for children",
+   "start": "2027-01-24",
+   "time": "11:00",
+   "venue": "MO Museum",
+   "town": "Vilnius",
+   "area": "vilnius",
+   "category": "family",
+   "desc": "Workshop with the Vilnius Short Film Festival.",
+   "url": "https://mo.lt/ivykiai/seimu-sekmadienis-su-vtff/"
+  },
+  {
+   "title": "Pelenė (Cinderella)",
+   "start": "2027-01-24",
+   "time": "14:00",
+   "venue": "Lėlė puppet theatre, Arklių g. 5",
+   "town": "Vilnius",
+   "area": "vilnius",
+   "category": "family",
+   "desc": "Puppet show for ages 3+.",
+   "url": "https://www.teatraslele.lt/repertuaras/"
   }
  ]
 }
