@@ -171,6 +171,18 @@
   ul.steps li.done .txt { text-decoration: line-through; opacity: .55; }
   #brew.flash .nextbox { box-shadow: 0 0 0 3px var(--accent); }
 .scale button:disabled { opacity: .35; pointer-events: none; }
+  #mini {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; display: flex; align-items: center; gap: 8px;
+    background: var(--head); color: var(--head-ink); padding: 10px 14px calc(env(safe-area-inset-bottom) + 10px);
+  }
+  #mini[hidden] { display: none; }
+  .minitxt { flex: 1; min-width: 0; font-size: .9rem; font-variant-numeric: tabular-nums; }
+  #mini button {
+    flex: 0 0 auto; border: 1px solid rgba(255,255,255,.3); background: transparent; color: var(--head-ink);
+    border-radius: 999px; padding: 8px 14px; font: inherit; font-size: .85rem; cursor: pointer;
+  }
+  #mini #miniopen { background: var(--head-ink); color: var(--head); font-weight: 700; }
+  body.hasmini main { padding-bottom: 90px; }
 </style>
 </head>
 <body>
@@ -190,10 +202,10 @@
 
 <section id="recipes">
   <div class="subtabs" role="tablist" aria-label="Brewer">
-    <button role="tab" aria-selected="true" data-brewer="aeropress">AeroPress</button>
-    <button role="tab" aria-selected="false" data-brewer="v60">V60</button>
-    <button role="tab" aria-selected="false" data-brewer="kone">Kone</button>
+    <button role="tab" aria-selected="true" data-brewer="v60">V60</button>
+    <button role="tab" aria-selected="false" data-brewer="aeropress">AeroPress</button>
     <button role="tab" aria-selected="false" data-brewer="flat">Melitta #4</button>
+    <button role="tab" aria-selected="false" data-brewer="kone">Kone</button>
   </div>
   <div>
     <div class="subtabs sizes" role="tablist" aria-label="Size">
@@ -234,11 +246,11 @@
 <section id="gear" hidden>
   <article class="card">
     <ul class="plain">
-      <li><strong>Baratza Encore:</strong> V60 has worked at 14-19 clicks, AeroPress espresso-style at 14, AeroPress inverted at 26.</li>
+      <li><strong>Baratza Encore:</strong> V60 has worked at 14-21 clicks, AeroPress espresso-style at 14, AeroPress inverted at 26.</li>
       <li><strong>Hario Skerton Pro:</strong> Counted in clicks from the bottom. In Encore clicks: 1 = 12-14, 2 = 15-18, 3 = 19-21, 4 = 22-25, 5 = 26-28, 6 = 29-32, 7 = 33-35, 8 = 36-39, 9 = 40. One step is about 3 Encore clicks. Setting 3 stalled one V60 with an earlier bean (over 4:00, muddy).</li>
-      <li><strong>V60 size 02:</strong> Comfortable up to about 35 g of coffee and 450 g of water; these are approximate. For more, brew in two batches or use a 03.</li>
+      <li><strong>V60 size 02:</strong> Has worked up to 37 g of coffee and 520 g of water. 50 g and 600 g stalled; for that much, brew in two batches or use a 03.</li>
       <li><strong>Able Kone:</strong> Reusable metal filter. Not dialed in yet; grind settings are estimates.</li>
-      <li><strong>Melitta #4:</strong> Unbranded cone dripper with a narrow base. Not dialed in yet; check how much coffee it holds before a large batch.</li>
+      <li><strong>Melitta #4:</strong> Unbranded cone dripper with a narrow base. Holds 54 g of coffee and 750 g of water, which worked at 20 clicks. Smaller sizes are not dialed in yet.</li>
     </ul>
   </article>
 </section>
@@ -253,6 +265,12 @@
     <button id="awake" type="button" aria-pressed="true" hidden>Screen awake: on</button>
   </div>
   <div class="brew-body"></div>
+</div>
+
+<div id="mini" hidden>
+  <span class="minitxt"></span>
+  <button id="miniend" type="button">End</button>
+  <button id="miniopen" type="button">Resume brew</button>
 </div>
 
 <noscript><p style="padding:16px">This page needs JavaScript to show the recipes.</p></noscript>
@@ -288,8 +306,8 @@
         { t: 'Pour to [[300]] g.', at: 75 }
       ] },
 
-    { log: true, brewer: 'v60', title: 'V60 4:6', note: 'Makes about [[220]] g in the cup. At 19 clicks: not bitter, a bit more flavor, 4:20 draw-down. Try 21 clicks, which should shorten the draw-down and bring out more flavor.',
-      coffee: 22, water: 264, temp: '95°C', clicks: '21', time: '3:15-3:45', timeLabel: 'target', end: 225,
+    { log: true, brewer: 'v60', title: 'V60 4:6', note: 'Makes about [[220]] g in the cup. At 21 clicks: light body, a bit weak, 4:27 draw-down. For more strength, use a little more coffee with the same water.',
+      coffee: 22, water: 264, temp: '95°C', clicks: '21', time: '4:15-4:30', timeLabel: 'target', end: 270,
       steps: [
         { t: 'Pour gently to [[53]] g.', at: 0 },
         { t: 'Pour to [[106]] g.', at: 45 },
@@ -297,7 +315,7 @@
         { t: 'Pour to [[211]] g.', at: 135 },
         { t: 'Pour to [[264]] g.', at: 180 }
       ],
-      tip: 'No swirl. Drop to 92°C only if it is still bitter.' },
+      tip: 'No swirl. Drop to 92°C only if it tastes bitter.' },
 
     { brewer: 'v60', title: 'V60, 3 pours, stronger', coffee: 27, water: 300, temp: '95°C', clicks: '14', time: '3:15-3:45', timeLabel: 'target', end: 225,
       steps: [
@@ -307,18 +325,18 @@
       ],
       tip: 'Go 1 click coarser if it passes 4:00.' },
 
-    { brewer: 'aeropress', title: 'AeroPress, 2022 championship recipe', note: 'Inverted, then diluted. Water below is the total after dilution.',
-      coffee: 18, water: 150, temp: '90°C', clicks: '26', time: '1:30', timeLabel: 'flip', end: 130,
+    { brewer: 'aeropress', title: 'AeroPress, 2022 championship recipe', note: 'Inverted. Very good undiluted; add water at the end for a longer, milder cup.',
+      coffee: 18, water: 94, temp: '90°C', clicks: '26', time: '1:30', timeLabel: 'flip', end: 130,
       steps: [
         { t: 'Pour [[94]] g and stir gently 35 times.', at: 0 },
         { t: 'Cap and press out the air.', at: 80 },
         { t: 'Flip.', at: 90 },
         { t: 'Press until 2:10; this gives about [[60]] g.', at: 100 },
-        { t: 'Add hot water up to [[150]] g total.' }
+        { t: 'Optional: add hot water up to [[150]] g total.' }
       ],
-      tip: 'For a stronger cup, stop at [[110]]-[[120]] g. 26 clicks is a starting guess; the original uses a coarse, sifted grind.' },
+      tip: 'If diluting, stop at [[110]]-[[120]] g for a stronger cup. The original uses a coarse, sifted grind.' },
 
-    { brewer: 'v60', size: '450', title: 'V60, 450 g', note: 'Near the limit for a size 02.',
+    { log: true, brewer: 'v60', size: '450', title: 'V60, 450 g', note: 'Also very good scaled up to 37 g of coffee and 520 g of water, which drained in 3:16.',
       coffee: 32, water: 450, temp: '95°C', clicks: '17', time: '~3:45', timeLabel: 'target', end: 225,
       steps: [
         { t: 'Bloom to [[64]] g.', at: 0 },
@@ -339,12 +357,13 @@
     { brewer: 'kone', name: 'Able Kone', temp: '95°C', clicks: { cup: '18', '450': '20', large: '22' }, largeTime: '4:00-4:30', largeEnd: 270,
       tip: 'Bitter or stalled: go coarser. Sour, weak or too fast: go finer.' },
     { brewer: 'flat', name: 'Melitta #4', temp: '94°C', clicks: { cup: '16', '450': '18', large: '20' },
+      notes: { '750': 'Drained in 5:20-5:48 at 20 clicks.' },
       tip: 'Bitter or stalled: go coarser. Sour, weak or too fast: go finer.' }
   ].forEach(function (b) {
     batches.forEach(function (z) {
       var large = z.water >= 600;
       recipes.push({
-        brewer: b.brewer, size: z.size, title: b.name + ', ' + z.label, note: b.brewer === 'flat' && large ? 'Check that the dripper holds this much.' : '',
+        log: true, brewer: b.brewer, size: z.size, title: b.name + ', ' + z.label, note: (b.notes || {})[z.size] || '',
         coffee: z.coffee, water: z.water, temp: b.temp, clicks: b.clicks[z.size] || b.clicks.large,
         time: large ? (b.largeTime || '4:30-5:30') : (z.size === 'cup' ? '~3:00' : '~3:45'), timeLabel: 'target',
         end: large ? (b.largeEnd || 300) : (z.size === 'cup' ? 180 : 225),
@@ -433,7 +452,7 @@
       var bt = document.createElement('button');
       bt.type = 'button'; bt.textContent = b.name; bt.setAttribute('aria-pressed', b === roast ? 'true' : 'false');
       bt.addEventListener('click', function () {
-        if (b === roast) return;
+        if (b === roast || !okToStop()) return;
         try { localStorage.setItem('coffee-roast', b.id); } catch (e) {}
         location.reload();
       });
@@ -447,6 +466,7 @@
       var o = document.createElement('option'); o.value = g.id; o.textContent = g.name; o.selected = g === grinder; gs.appendChild(o);
     });
     gs.addEventListener('change', function () {
+      if (!okToStop()) { gs.value = grinder.id; return; }
       try { localStorage.setItem('coffee-grinder', gs.value); } catch (e) {}
       location.reload();
     });
@@ -562,9 +582,17 @@
   // ---------- Brew page ----------
   var brewEl = document.getElementById('brew');
   var brewBody = brewEl.querySelector('.brew-body');
-  var teardown = null;
+  // The brew on the brew screen. Going back while its timer is in use only hides the screen: the timer
+  // keeps running and the bar at the bottom of the page brings it back.
+  var active = null;
+  var miniEl = document.getElementById('mini'), miniTxt = miniEl.querySelector('.minitxt'), miniOpen = document.getElementById('miniopen');
+  function okToStop() {
+    return !(active && active.inProgress()) || window.confirm('A brew is in progress. Stop it?');
+  }
 
   function openBrew(r) {
+    if (active && active.r === r && active.inProgress()) { showBrew(); return; }
+    if (!okToStop()) return;
     closeBrew();
     var factor = 1;
     brewBody.innerHTML =
@@ -657,7 +685,7 @@
     }
     function refresh() {
       var p = phase(), t = finished ? finalTime : p.t, activeIdx = p.activeIdx, nextIdx = p.nextIdx;
-      var showResult = finished && pourOver;
+      var showResult = finished;
       resultEl.hidden = !showResult;
       nextBox.hidden = showResult;
       curBox.classList.remove('over'); nextAtEl.textContent = '';
@@ -677,9 +705,8 @@
       barFill.style.width = Math.max(0, Math.min(1, frac)) * 100 + '%';
 
       // Next card
-      if (finished && !pourOver) {
+      if (finished) {
         countEl.textContent = 'Done'; subEl.textContent = '';
-        nextLblEl.textContent = 'Finished'; nextTxtEl.textContent = 'Enjoy your coffee.';
       } else if (!started) {
         countEl.textContent = 'Ready'; subEl.textContent = 'tap start';
         nextLblEl.textContent = 'First step';
@@ -698,16 +725,17 @@
         nextLblEl.textContent = 'Finish'; nextTxtEl.textContent = 'Done at about ' + fmtTime(r.end);
       }
 
-      // Result card (pour-over, after Drained)
+      // Result card (pour-over: after Drained; AeroPress: when the timer ends)
       if (showResult) {
         resTime.textContent = fmtTime(finalTime);
-        resTarget.textContent = 'Target ' + r.time;
-        resHint.textContent = finalTime > win.hi ? gtxt('Slow. If it tasted bitter or muddy, try 1-2 clicks coarser.')
+        resTarget.textContent = (pourOver ? 'Target ' : r.timeLabel.charAt(0).toUpperCase() + r.timeLabel.slice(1) + ' ') + r.time;
+        resHint.textContent = !pourOver ? 'Enjoy your coffee.'
+          : finalTime > win.hi ? gtxt('Slow. If it tasted bitter or muddy, try 1-2 clicks coarser.')
           : finalTime < win.lo ? gtxt('Fast. If it tasted thin or sour, try 1-2 clicks finer.')
           : 'In range. If you liked the cup, keep these settings.';
         var parts = [r.title];
         parts.push(roast.name + ' roast');
-        parts.push(Math.round(r.coffee * factor) + ' g', Math.round(r.water * factor) + ' g', r.temp, grinder.name + ' ' + r.clicks + ' clicks', fmtTime(finalTime));
+        parts.push(Math.round(r.coffee * factor) + ' g', Math.round(r.water * factor) + ' g', r.temp, grinder.name + ' ' + r.clicks + ' clicks', pourOver ? fmtTime(finalTime) : r.timeLabel + ' ' + r.time);
         logLine.textContent = parts.join(' · ');
       }
 
@@ -727,6 +755,10 @@
       // Button
       if (!tick) goBtn.textContent = finished ? 'Start' : (started ? 'Resume' : 'Start');
       else goBtn.textContent = p.drawdown ? 'Drained' : 'Pause';
+
+      // Bar on the main page
+      miniTxt.textContent = r.title + ' · ' + (finished ? 'done' : fmtTime(t) + (tick ? '' : ' (paused)'));
+      miniOpen.textContent = finished ? 'Show result' : 'Resume brew';
       return t;
     }
     function update() {
@@ -738,7 +770,7 @@
       if (pourOver) {
         if (t >= r.end && tick && !fired.end) { fired.end = true; beep(true); flash(); }
       } else if (t >= r.end && tick) {
-        finalTime = t; finished = true; pause(); refresh(); beep(true); flash();
+        finalTime = r.end; finished = true; pause(); refresh(); beep(true); flash();
       }
     }
     function start() {
@@ -778,30 +810,49 @@
       } catch (e) { copyBtn.textContent = 'Copy failed'; }
     });
 
-    teardown = function () { if (tick) { clearInterval(tick); tick = null; } };
+    active = {
+      r: r,
+      inProgress: function () { return started && !finished; },
+      stop: function () { if (tick) { clearInterval(tick); tick = null; } }
+    };
     render();
+    showBrew();
+    brewEl.scrollTop = 0;
+  }
+
+  function setMini(on) { miniEl.hidden = !on; document.body.classList.toggle('hasmini', on); }
+  function showBrew() {
+    setMini(false);
     brewEl.hidden = false;
     document.body.classList.add('locked');
-    brewEl.scrollTop = 0;
     brewOpen = true;
     requestLock();
     // A history entry, so the phone's back gesture closes the brew screen instead of leaving the page.
     try { if (!(history.state && history.state.brew)) history.pushState({ brew: true }, ''); } catch (e) {}
   }
 
-  function closeBrew() {
-    if (teardown) { teardown(); teardown = null; }
+  function hideBrew() {
     brewOpen = false;
     releaseLock();
     brewEl.hidden = true;
     document.body.classList.remove('locked');
   }
+  function closeBrew() {
+    if (active) { active.stop(); active = null; }
+    setMini(false);
+    hideBrew();
+  }
+  function backFromBrew() {
+    if (active && active.inProgress()) { hideBrew(); setMini(true); } else closeBrew();
+  }
+  miniOpen.addEventListener('click', showBrew);
+  document.getElementById('miniend').addEventListener('click', closeBrew);
   // After a reload the brew screen is closed, so drop a leftover brew entry.
   try { if (history.state && history.state.brew) history.replaceState(null, ''); } catch (e) {}
   function leaveBrew() {
-    if (history.state && history.state.brew) history.back(); else closeBrew();
+    if (history.state && history.state.brew) history.back(); else backFromBrew();
   }
-  window.addEventListener('popstate', function () { if (!brewEl.hidden) closeBrew(); });
+  window.addEventListener('popstate', function () { if (!brewEl.hidden) backFromBrew(); });
   document.getElementById('back').addEventListener('click', leaveBrew);
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !brewEl.hidden) leaveBrew(); });
 
@@ -823,7 +874,7 @@
   show(startTab);
 
   // ---------- Brewer switches ----------
-  var defaults = { recipes: 'aeropress' };
+  var defaults = { recipes: 'v60' };
   Object.keys(defaults).forEach(function (sectionId) {
     var section = document.getElementById(sectionId);
     var subs = section.querySelectorAll('.subtabs button[data-brewer]');
