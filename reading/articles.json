@@ -1,6 +1,54 @@
 {
- "generated": "2026-12-22T06:01:45+02:00",
+ "generated": "2026-12-24T06:03:27+02:00",
  "issues": [
+  {
+   "title": "Daily Digest [Dec 24]",
+   "delivered": "2026-12-24",
+   "articles": [
+    {
+     "title": "What Nathaniel Hawthorne’s Notebooks Reveal About His Creative Process",
+     "source": "Literary Hub",
+     "url": "https://lithub.com/what-nathaniel-hawthornes-notebooks-reveal-about-his-creative-process/",
+     "read": false
+    },
+    {
+     "title": "Bronislaw Malinowski the scholar was cool, empathetic, methodical. Malinowski the diarist was all daydreams and drugs",
+     "source": "Arts & Letters Daily",
+     "url": "https://thereader.mitpress.mit.edu/the-anthropologist-who-unraveled-in-melanesia/",
+     "read": false
+    },
+    {
+     "title": "Daniella Shreir: God and the Devil: The Life and Work of Ingmar Bergman by Peter Cowie",
+     "source": "London Review of Books",
+     "url": "https://www.lrb.co.uk/the-paper/v48/n23/daniella-shreir/inner-violence",
+     "read": false
+    },
+    {
+     "title": "Francis Gooding: Magic Art by André Breton, translated by Michael Richardson, Krzysztof Fijalkowski and Dawn Ades",
+     "source": "London Review of Books",
+     "url": "https://www.lrb.co.uk/the-paper/v48/n23/francis-gooding/a-demon-called-jappard",
+     "read": false
+    },
+    {
+     "title": "We Should All Be Therapists Communists",
+     "source": "Bookforum",
+     "url": "https://www.bookforum.com/print/3302/we-should-all-be-therapists-communists-63087",
+     "read": false
+    },
+    {
+     "title": "The hominin in the mirror",
+     "source": "Aeon",
+     "url": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
+     "read": false
+    },
+    {
+     "title": "Jumpers",
+     "source": "New Yorker, 2003",
+     "url": "https://www.newyorker.com/magazine/2003/10/13/jumpers",
+     "read": false
+    }
+   ]
+  },
   {
    "title": "Daily Digest [Dec 22]",
    "delivered": "2026-12-22",
@@ -45,6 +93,54 @@
      "title": "College students are struggling to comprehend Dickens. But what does it mean to understand what you read?",
      "source": "Arts & Letters Daily",
      "url": "https://www.chronicle.com/article/what-does-it-mean-to-understand-what-you-read",
+     "read": false
+    }
+   ]
+  },
+  {
+   "title": "Daily Digest Trial [Dec 22]",
+   "delivered": "2026-12-22",
+   "articles": [
+    {
+     "title": "RUMAAN ALAM: Hermione Lee’s Anita Brookner: Art and Life",
+     "source": "Bookforum",
+     "url": "https://www.bookforum.com/print/3302/the-dour-and-the-glory-63074",
+     "read": false
+    },
+    {
+     "title": "Ways of Being",
+     "source": "Bookforum",
+     "url": "https://www.bookforum.com/print/3302/ways-of-being-63093",
+     "read": false
+    },
+    {
+     "title": "Flare-Up: The Dubious, Noirlike History of Solar Power",
+     "source": "The Paris Review Blog",
+     "url": "https://www.theparisreview.org/blog/2026/12/18/solar-flare/",
+     "read": false
+    },
+    {
+     "title": "Mary Wellesley: In the Depths",
+     "source": "London Review of Books",
+     "url": "https://www.lrb.co.uk/the-paper/v48/n23/mary-wellesley/in-the-depths",
+     "read": false
+    },
+    {
+     "title": "Nicholas Penny: At York Art Gallery: On John Flaxman",
+     "source": "London Review of Books",
+     "url": "https://www.lrb.co.uk/the-paper/v48/n23/nicholas-penny/at-york-art-gallery",
+     "read": false
+    },
+    {
+     "title": "Liam Shaw: Friction: A Biography by Jennifer R. Vail",
+     "source": "London Review of Books",
+     "url": "https://www.lrb.co.uk/the-paper/v48/n23/liam-shaw/chariots-on-fire",
+     "read": false
+    },
+    {
+     "title": "The Ecstasy of Influence",
+     "source": "Harper's, 2007",
+     "url": "https://harpers.org/archive/2007/02/the-ecstasy-of-influence/",
      "read": false
     }
    ]
