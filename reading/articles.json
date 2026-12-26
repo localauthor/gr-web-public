@@ -1,6 +1,54 @@
 {
- "generated": "2026-12-24T06:03:27+02:00",
+ "generated": "2026-12-26T06:02:22+02:00",
  "issues": [
+  {
+   "title": "Daily Digest [Dec 26]",
+   "delivered": "2026-12-26",
+   "articles": [
+    {
+     "title": "How to Begin by Edmund de Waal review – what does it take to become an artist?",
+     "source": "Guardian Books",
+     "url": "https://www.theguardian.com/books/2026/dec/25/how-to-begin-by-edmund-de-waal-review-what-does-it-take-to-become-an-artist",
+     "read": false
+    },
+    {
+     "title": "Intimacy Industrialized (Hari Kunzru)",
+     "source": "New York Review of Books",
+     "url": "https://www.nybooks.com/articles/2027/01/14/intimacy-industrialized-the-yahoo-boys-barragan/",
+     "read": false
+    },
+    {
+     "title": "Violence Made Visible (Alma Guillermoprieto)",
+     "source": "New York Review of Books",
+     "url": "https://www.nybooks.com/articles/2027/01/14/violence-made-visible-doris-salcedo/",
+     "read": false
+    },
+    {
+     "title": "System Breakdown",
+     "source": "The Point",
+     "url": "https://thepointmag.com/criticism/system-breakdown/",
+     "read": false
+    },
+    {
+     "title": "Madeleine Schwartz: Diary: At Puy du Fou",
+     "source": "London Review of Books",
+     "url": "https://www.lrb.co.uk/the-paper/v48/n23/madeleine-schwartz/diary",
+     "read": false
+    },
+    {
+     "title": "For Peat’s Sake (Annie Proulx)",
+     "source": "New York Review of Books",
+     "url": "https://www.nybooks.com/articles/2027/01/14/for-peats-sake-bogland-turetsky/",
+     "read": false
+    },
+    {
+     "title": "The Really Big One",
+     "source": "New Yorker, 2015",
+     "url": "https://www.newyorker.com/magazine/2015/07/20/the-really-big-one",
+     "read": false
+    }
+   ]
+  },
   {
    "title": "Daily Digest [Dec 24]",
    "delivered": "2026-12-24",
