@@ -1,6 +1,210 @@
 {
- "generated": "2026-12-27T06:01:37+02:00",
+ "generated": "2026-12-28T06:02:11+02:00",
  "issues": [
+  {
+   "title": "The New Yorker Magazine [Dec 28]",
+   "delivered": "2026-12-28",
+   "articles": [
+    {
+     "title": "What to Do for New Year’s Eve in N.Y.C.",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/culture/goings-on/what-to-do-for-new-years-eve-in-nyc",
+     "read": false
+    },
+    {
+     "title": "What Hollywood Should Adapt Next",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/books/what-were-reading/what-hollywood-should-adapt-next",
+     "read": false
+    },
+    {
+     "title": "Can World Leaders Get a Grip on A.I.?",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/28/can-world-leaders-get-a-grip-on-ai",
+     "read": false
+    },
+    {
+     "title": "The Cobble Hill Rumor Mill",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/28/the-cobble-hill-rumor-mill",
+     "read": false
+    },
+    {
+     "title": "Lisa Hanawalt, Certified Horse Girl",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/28/lisa-hanawalt-certified-horse-girl",
+     "read": false
+    },
+    {
+     "title": "The Plaza, Under Cover",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/28/the-plaza-under-cover",
+     "read": false
+    },
+    {
+     "title": "You Better Watch Out",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/28/you-better-watch-out",
+     "read": false
+    },
+    {
+     "title": "How The Onion Took Over Infowars",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/28/area-man-buys-paper",
+     "read": false
+    },
+    {
+     "title": "What Mikey February Is Thinking",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/28/what-mikey-february-is-thinking",
+     "read": false
+    },
+    {
+     "title": "Mid-Abduction Thoughts",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/28/mid-abduction-thoughts",
+     "read": false
+    },
+    {
+     "title": "Visiting Hours",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/28/visiting-hours",
+     "read": false
+    },
+    {
+     "title": "Mixed Signals",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/28/mixed-signals",
+     "read": false
+    },
+    {
+     "title": "The Tractor Beam",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/28/the-tractor-beam",
+     "read": false
+    },
+    {
+     "title": "Earth Guide 2.0",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/28/earth-guide-2-0",
+     "read": false
+    },
+    {
+     "title": "The Aliens Among Us",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/28/the-aliens-among-us",
+     "read": false
+    },
+    {
+     "title": "Higher Intelligence",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/28/higher-intelligence",
+     "read": false
+    },
+    {
+     "title": "Interplanetary Transplant",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/28/interplanetary-transplant",
+     "read": false
+    },
+    {
+     "title": "Spot the Space Oddities",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/28/spot-the-space-oddities",
+     "read": false
+    },
+    {
+     "title": "Flying Saucer",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/28/flying-saucer",
+     "read": false
+    },
+    {
+     "title": "Catalogues: Monday, December 21, 2026",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/puzzles-and-games-dept/catalogues/2026/12/21",
+     "read": false
+    },
+    {
+     "title": "The Crossword: Monday, December 21, 2026",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/puzzles-and-games-dept/crossword/2026/12/21",
+     "read": false
+    },
+    {
+     "title": "Lost in Translation Cryptogram Puzzle",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/28/lost-in-translation",
+     "read": false
+    },
+    {
+     "title": "Laugh Lines: Monday, December 21, 2026",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/puzzles-and-games-dept/laugh-lines/2026/12/21",
+     "read": false
+    },
+    {
+     "title": "Catalogues: Tuesday, December 22, 2026",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/puzzles-and-games-dept/catalogues/2026/12/22",
+     "read": false
+    },
+    {
+     "title": "Scrooge’s Good News",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/28/scrooges-good-news",
+     "read": false
+    },
+    {
+     "title": "“Private Detective Hired by Children”",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/28/private-detective-hired-by-children-fiction-jonathan-lethem",
+     "read": false
+    },
+    {
+     "title": "How the Grinch Really Stole Christmas",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/28/how-the-grinch-really-stole-christmas",
+     "read": false
+    },
+    {
+     "title": "Robert Ryman’s Reality",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/28/the-real-thing-robert-ryman-art-review",
+     "read": false
+    },
+    {
+     "title": "Briefly Noted",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/28/crossing-the-rubicon-how-flowers-made-our-world-bright-monday-roadshow",
+     "read": false
+    },
+    {
+     "title": "Marina Abramović’s Balkan Extravaganza",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/28/balkan-erotic-epic-marina-abramovic-dance-review",
+     "read": false
+    },
+    {
+     "title": "The Neutered Drama of “Artificial”",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/28/artificial-movie-review",
+     "read": false
+    },
+    {
+     "title": "“Medieval Love Affair”",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/28/medieval-love-affair-molly-peacock-poem",
+     "read": false
+    },
+    {
+     "title": "Greetings, Friends!",
+     "source": "The New Yorker Magazine",
+     "url": "https://www.newyorker.com/magazine/2026/12/28/greetings-friends",
+     "read": false
+    }
+   ]
+  },
   {
    "title": "Daily Digest [Dec 26]",
    "delivered": "2026-12-26",
