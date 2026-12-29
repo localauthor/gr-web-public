@@ -1,6 +1,54 @@
 {
- "generated": "2026-12-28T06:02:11+02:00",
+ "generated": "2026-12-29T06:02:39+02:00",
  "issues": [
+  {
+   "title": "Daily Digest [Dec 29]",
+   "delivered": "2026-12-29",
+   "articles": [
+    {
+     "title": "The One Telling the Story (Zadie Smith)",
+     "source": "New York Review of Books",
+     "url": "https://www.nybooks.com/articles/2027/01/14/the-one-telling-the-story-sally-rooney/",
+     "read": false
+    },
+    {
+     "title": "Where’s Fido? (Susan Tallman)",
+     "source": "New York Review of Books",
+     "url": "https://www.nybooks.com/articles/2027/01/14/wheres-fido-the-dogs-gaze-laqueur/",
+     "read": false
+    },
+    {
+     "title": "Too Long at the Fair (Dennis Duncan)",
+     "source": "New York Review of Books",
+     "url": "https://www.nybooks.com/articles/2027/01/14/too-long-at-the-fair-the-frankfurt-kabuff/",
+     "read": false
+    },
+    {
+     "title": "Making a splash",
+     "source": "Times Literary Supplement",
+     "url": "https://www.the-tls.com/arts/visual-arts/david-hockney-james-cahill-paul-morley-book-review-michael-bracewell",
+     "read": false
+    },
+    {
+     "title": "JAMIE HOOD: Rosalyn Drexler’s The Cosmopolitan Girl",
+     "source": "Bookforum",
+     "url": "https://www.bookforum.com/print/3302/no-holds-barred-63206",
+     "read": false
+    },
+    {
+     "title": "Ben Green: Unnatural Maths",
+     "source": "London Review of Books",
+     "url": "https://www.lrb.co.uk/the-paper/v48/n23/ben-green/unnatural-maths",
+     "read": false
+    },
+    {
+     "title": "The School",
+     "source": "Esquire, 2006",
+     "url": "https://www.esquire.com/news-politics/a1173/esq0606school-140/",
+     "read": false
+    }
+   ]
+  },
   {
    "title": "The New Yorker Magazine [Dec 28]",
    "delivered": "2026-12-28",
