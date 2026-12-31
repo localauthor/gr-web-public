@@ -1,6 +1,54 @@
 {
- "generated": "2026-12-29T06:02:39+02:00",
+ "generated": "2026-12-31T06:02:23+02:00",
  "issues": [
+  {
+   "title": "Daily Digest [Dec 31]",
+   "delivered": "2026-12-31",
+   "articles": [
+    {
+     "title": "The Tenth Muse (Anahid Nersessian)",
+     "source": "New York Review of Books",
+     "url": "https://www.nybooks.com/articles/2027/01/14/the-tenth-muse-sappho-mary-barnard/",
+     "read": false
+    },
+    {
+     "title": "Sneaking Off into Literature (Ursula Lindsey)",
+     "source": "New York Review of Books",
+     "url": "https://www.nybooks.com/articles/2027/01/14/sneaking-off-into-literature-rabih-alameddine/",
+     "read": false
+    },
+    {
+     "title": "In the Foundries of Siena (C.D. Dickerson)",
+     "source": "New York Review of Books",
+     "url": "https://www.nybooks.com/articles/2027/01/14/in-the-foundries-of-siena-the-art-of-bronze-frick-exhibition/",
+     "read": false
+    },
+    {
+     "title": "The Lady Vanishes",
+     "source": "Bookforum",
+     "url": "https://www.bookforum.com/print/3302/the-lady-vanishes-63117",
+     "read": false
+    },
+    {
+     "title": "The Last Best Place on the Internet by Richard Cooke review – how Wikipedia conquered the world",
+     "source": "Guardian Books",
+     "url": "https://www.theguardian.com/books/2026/dec/30/the-last-best-place-on-the-internet-by-richard-cooke-review-how-wikipedia-conquered-the-world",
+     "read": false
+    },
+    {
+     "title": "Does Earth self-regulate? The Gaia hypothesis has gotten an unexpected boost from a scientist who was previously one of its sharpest critics",
+     "source": "Arts & Letters Daily",
+     "url": "https://nautil.us/a-radical-twist-on-gaia-fifty-years-later-1287779",
+     "read": false
+    },
+    {
+     "title": "The Incredible Story of the Collar Bomb Heist",
+     "source": "Wired, 2010",
+     "url": "https://www.wired.com/2010/12/ff-collarbomb/",
+     "read": false
+    }
+   ]
+  },
   {
    "title": "Daily Digest [Dec 29]",
    "delivered": "2026-12-29",
