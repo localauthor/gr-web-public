@@ -1,6 +1,54 @@
 {
- "generated": "2026-12-31T06:02:23+02:00",
+ "generated": "2027-01-02T06:02:22+02:00",
  "issues": [
+  {
+   "title": "Daily Digest [Jan 02]",
+   "delivered": "2027-01-02",
+   "articles": [
+    {
+     "title": "Reading Lessons",
+     "source": "3 Quarks Daily",
+     "url": "https://www.lrb.co.uk/the-paper/v48/n23/toril-moi/reading-lessons",
+     "read": false
+    },
+    {
+     "title": "Polished by the Years (Michael Hofmann)",
+     "source": "New York Review of Books",
+     "url": "https://www.nybooks.com/articles/2027/01/14/polished-by-the-years-fatherland-pawlikowski/",
+     "read": false
+    },
+    {
+     "title": "The state protects; the state persecutes. Judith Shklar’s liberalism is marked by startling contrarianism",
+     "source": "Arts & Letters Daily",
+     "url": "https://www.newyorker.com/magazine/2026/12/21/the-liberalism-of-fear-judith-n-shklar-book-review",
+     "read": false
+    },
+    {
+     "title": "John Ashbery, child prodigy. He wrote his first poem at the age of 8, won the county spelling bee, and started his own newspaper — in Latin",
+     "source": "Arts & Letters Daily",
+     "url": "https://evankindley.substack.com/p/john-ashbery-quiz-kid",
+     "read": false
+    },
+    {
+     "title": "The Inconvenient Truths About British Landscape",
+     "source": "Hyperallergic",
+     "url": "https://hyperallergic.com/the-inconvenient-truths-about-british-landscape/",
+     "read": false
+    },
+    {
+     "title": "James Vincent: Tick Tock Tock",
+     "source": "London Review of Books",
+     "url": "https://www.lrb.co.uk/the-paper/v48/n23/james-vincent/tick-tock-tock",
+     "read": false
+    },
+    {
+     "title": "Twelve Minutes and a Life",
+     "source": "Runner's World, 2020",
+     "url": "https://www.runnersworld.com/runners-stories/a32883923/ahmaud-arbery-death-running-and-racism/",
+     "read": false
+    }
+   ]
+  },
   {
    "title": "Daily Digest [Dec 31]",
    "delivered": "2026-12-31",
@@ -543,7 +591,7 @@
      "title": "The Life and Death of a Nonprofit Pharmacy",
      "source": "The New Yorker Magazine",
      "url": "https://www.newyorker.com/magazine/2026/12/21/the-life-and-death-of-a-nonprofit-pharmacy",
-     "read": false
+     "read": true
     },
     {
      "title": "The People Who Can’t Escape Their Daydreams",
